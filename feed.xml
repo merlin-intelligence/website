@@ -5,7 +5,7 @@
   <link href="https://www.merlin-intelligence.eu/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.merlin-intelligence.eu/" rel="alternate" type="text/html"/>
   <id>https://www.merlin-intelligence.eu/</id>
-  <updated>2026-11-06T09:00:00Z</updated>
+  <updated>2026-12-01T09:00:00Z</updated>
   <author>
     <name>Marion Schaeffer</name>
     <uri>https://www.merlin-intelligence.eu/team/marion-schaeffer.html</uri>
@@ -14,6 +14,17 @@
     <name>François Oustry</name>
     <uri>https://www.merlin-intelligence.eu/team/francois-oustry.html</uri>
   </author>
+
+  <entry>
+    <title>When the Spark Hit the Leverage, Credit Spoke Louder Than Equities</title>
+    <link href="https://www.merlin-intelligence.eu/articles/macro-research-2026-11-30.html" rel="alternate" type="text/html"/>
+    <link href="https://www.merlin-intelligence.eu/assets/images/macro-2026-11-30-display1-ytd.png" rel="enclosure" type="image/png"/>
+    <id>https://www.merlin-intelligence.eu/articles/macro-research-2026-11-30.html</id>
+    <published>2026-12-01T09:00:00Z</published>
+    <updated>2026-12-01T09:00:00Z</updated>
+    <category term="Global Macro Research"/>
+    <summary>Equilibrium Portfolio Series, Part 3. Dissecting November 2026's Quant Quake II, AI equity-credit divergence, and commodity unwind through three multi-hop causal traversals across the Merlin Global Macro Research Ontology, and how the walk-forward equilibrium portfolio absorbed the shock (-1.78% MaxDD, +11.32% YTD) while rotating into an 87.0% preservation fortress.</summary>
+  </entry>
 
   <entry>
     <title>Patience Is Priced, Scarcity Is Scarce, and Beta Is Rationed</title>
