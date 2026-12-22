@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover how formal ontology learning enriches financial stress testing by revealing emerging economic interdependencies across markets, portfolios, and financial institutions.">
+<link rel="canonical" href="https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html">
+<link rel="alternate" type="application/atom+xml" title="Merlin Intelligence Research Feed" href="https://www.merlin-intelligence.eu/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html">
+<meta property="og:title" content="Stress testing emerging risks before the data exists — Merlin Intelligence">
+<meta property="og:description" content="How can financial institutions stress-test risks that have yet to accumulate sufficient historical evidence? Merlin Intelligence explores five structural scenarios through formal ontology learning and a live multi-asset portfolio.">
+<meta property="og:site_name" content="Merlin Intelligence">
+<meta property="article:published_time" content="2026-12-18T09:00:00Z">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stress testing emerging risks before the data exists — Merlin Intelligence">
+<meta name="twitter:description" content="The same Dollar shock can produce radically different financial outcomes. Discover how formal ontologies enrich stress testing across financial institutions.">
+<meta name="citation_title" content="Stress testing emerging risks before the data exists">
+<meta name="citation_author" content="Oustry, François">
+<meta name="citation_author" content="Schaeffer, Marion">
+<meta name="citation_publication_date" content="2026/12/18">
+<meta name="citation_journal_title" content="Merlin Intelligence — Global Macro Research">
+<meta name="citation_publisher" content="Merlin Intelligence">
+<meta name="citation_fulltext_html_url" content="https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html">
+<title>Stress testing emerging risks before the data exists — Merlin Intelligence</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html",
+  "url": "https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html",
+  "mainEntityOfPage": "https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html",
+  "headline": "Stress testing emerging risks before the data exists",
+  "alternativeHeadline": "How formal ontologies map cross-asset transmission mechanisms across portfolios and financial institutions—illustrated through a live US Dollar shock.",
+  "description": "Discover how formal ontology learning enriches financial stress testing by revealing emerging economic interdependencies across markets, portfolios, and financial institutions.",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://www.merlin-intelligence.eu/team/francois-oustry.html#person",
+      "name": "François Oustry",
+      "url": "https://www.merlin-intelligence.eu/team/francois-oustry.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.merlin-intelligence.eu/team/marion-schaeffer.html#person",
+      "name": "Marion Schaeffer",
+      "url": "https://www.merlin-intelligence.eu/team/marion-schaeffer.html"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.merlin-intelligence.eu/#organization",
+    "name": "Merlin Intelligence",
+    "url": "https://www.merlin-intelligence.eu/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.merlin-intelligence.eu/assets/images/MI-logo3.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Merlin Intelligence — Global Macro Research (Equilibrium Portfolio Series)",
+    "url": "https://www.merlin-intelligence.eu/pages/macro-research.html"
+  },
+  "keywords": [
+    "formal ontology learning",
+    "ontology-driven stress testing",
+    "financial institution stress testing",
+    "emergent cross-asset interdependencies",
+    "US Dollar crowding",
+    "AI wrong-way risk",
+    "institutional ex-post FX hedging",
+    "stablecoin T-bill reflexivity",
+    "equity-bond correlation breakdown",
+    "OWL 2 DL Pellet reasoning"
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/images/MI-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+
+<style>
+.wrap       { max-width: 720px; margin: 0 auto; padding: 0 2rem; }
+.wrap--wide { max-width: 1020px; margin: 0 auto; padding: 0 2rem; }
+
+.nav-sub a {
+  color: inherit; text-decoration: none;
+  border-bottom: 0.5px solid var(--rule);
+  padding-bottom: 0.1rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav-sub a:hover { color: var(--gold); border-color: var(--gold); }
+.nav-sub a.active { color: var(--gold); border-color: var(--gold); font-weight: 700; }
+
+/* ── Hero ───────────────────────────────────────── */
+.hero {
+  padding: 5.5rem 0 3.5rem;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(
+    -62deg,
+    transparent, transparent 80px,
+    rgba(162,120,68,0.055) 80px,
+    rgba(162,120,68,0.055) 80.5px
+  );
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem; color: var(--gold);
+  letter-spacing: 0.10em; text-transform: uppercase;
+  margin-bottom: 1.5rem; display: block;
+}
+.hero-headline {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.3rem, 5.6vw, 3.45rem);
+  font-weight: 400; line-height: 1.11;
+  color: var(--ink); margin-bottom: 1.2rem;
+  max-width: 840px;
+}
+.hero-headline em { font-style: italic; }
+
+/* ── Sections ───────────────────────────────────── */
+section {
+  padding: 4.5rem 0;
+  border-top: 0.5px solid var(--rule);
+}
+.sec-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem; color: var(--gold);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin-bottom: 0.9rem; display: block;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3.2vw, 2.1rem);
+  font-weight: 400; line-height: 1.22;
+  margin-bottom: 1.6rem; color: var(--ink);
+}
+.section-title em { font-style: italic; }
+p { margin-bottom: 1.15rem; line-height: 1.72; }
+p:last-child { margin-bottom: 0; }
+
+/* ── Sidecard & Callouts ────────────────────────── */
+.sidecard {
+  border-left: 2px solid var(--gold);
+  padding: 0.9rem 0 0.9rem 1.4rem;
+  margin: 2.2rem 0; color: var(--ink);
+  font-style: italic; font-size: 1.02rem;
+  line-height: 1.65;
+  background: rgba(162,120,68,0.03);
+}
+.sidecard strong { font-style: normal; }
+
+.note-box {
+  background: var(--pale);
+  border: 0.5px solid var(--rule);
+  padding: 1.1rem 1.3rem;
+  margin: 1.8rem 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--light);
+}
+.note-box strong {
+  color: var(--ink);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+/* ── Data Tables ────────────────────────────────── */
+.table-container {
+  overflow-x: auto;
+  margin: 2rem 0;
+  border: 0.5px solid var(--rule);
+  background: var(--pale);
+}
+table.macro-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  text-align: left;
+}
+table.macro-table th {
+  background: #EFEBE5;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  padding: 0.80rem 0.78rem;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 700;
+}
+table.macro-table td {
+  padding: 0.62rem 0.78rem;
+  border-bottom: 0.5px solid var(--rule);
+  color: var(--ink);
+  vertical-align: top;
+}
+table.macro-table tr:last-child td { border-bottom: none; }
+table.macro-table td.num { font-family: 'Space Mono', monospace; text-align: right; white-space: nowrap; }
+table.macro-table th.num { text-align: right; }
+table.macro-table tr.highlight-row { background: rgba(162,120,68,0.08); font-weight: 600; }
+.pos { color: #2D5A4C; font-weight: 600; }
+.neg { color: #8C3B32; font-weight: 600; }
+
+/* ── Charts & Figures ───────────────────────────── */
+figure.macro-figure {
+  margin: 2.8rem 0;
+  border: 0.5px solid var(--rule);
+  background: #FFFFFF;
+  padding: 1.2rem;
+  box-shadow: 0 4px 16px rgba(20, 18, 15, 0.03);
+}
+figcaption.macro-caption {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.70rem;
+  color: var(--light);
+  line-height: 1.55;
+  margin-top: 1rem;
+  padding: 0 0.4rem;
+}
+figcaption.macro-caption .fig-tag { color: var(--gold); font-weight: 700; }
+
+/* ── Footer ─────────────────────────────────────── */
+footer {
+  background: var(--dark);
+  border-top: 0.5px solid rgba(195,185,172,0.2);
+  padding: 3rem 0;
+}
+.footer-inner {
+  display: flex; justify-content: space-between;
+  align-items: center; flex-wrap: wrap; gap: 0.8rem;
+}
+.footer-copy {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.60rem; color: #5A544E; letter-spacing: 0.04em;
+}
+.footer-copy a {
+  color: #8C827A; text-decoration: none;
+  border-bottom: 0.5px solid rgba(140,130,122,0.3);
+  padding-bottom: 0.1rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.footer-copy a:hover { color: var(--gold); border-color: var(--gold); }
+
+/* ── Article additions ──────────────────────────── */
+.hero-meta {
+  font-family: 'Space Mono', monospace; font-size: 0.68rem;
+  color: var(--light); margin-top: 1.4rem;
+}
+.hero-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(1.18rem, 2.2vw, 1.52rem);
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--gold);
+  margin: -0.35rem 0 1.7rem;
+  max-width: 720px;
+}
+.subhead {
+  font-family: 'Playfair Display', serif; font-size: 1.35rem;
+  margin: 2.6rem 0 0.9rem; color: var(--ink); font-weight: 400;
+}
+.tk { font-family: 'Space Mono', monospace; font-size: 0.82em; }
+.ont { font-family: 'Space Mono', monospace; font-size: 0.76em; color: #785932; background: #EFE9E0; padding: 1px 4px; border: 0.5px solid #D9CFC2; }
+
+.bars { margin: 2rem 0 0.6rem; }
+.bars-title {
+  font-family: 'Playfair Display', serif; font-size: 1.08rem;
+  color: var(--ink); margin-bottom: 1rem;
+}
+.bar-row {
+  display: grid; grid-template-columns: 9.2rem 1fr 3.8rem;
+  align-items: center; gap: 0.8rem; margin-bottom: 0.6rem;
+  font-size: 0.86rem;
+}
+.bar-label { color: var(--ink); }
+.bar-track { background: var(--pale); border: 0.5px solid var(--rule); height: 1.15rem; }
+.bar-fill { height: 100%; background: var(--rule); }
+.bar-fill.is-strategy { background: var(--gold); }
+.bar-val { font-family: 'Space Mono', monospace; font-size: 0.8rem; text-align: right; color: var(--ink); }
+.bars-note { font-size: 0.8rem; color: var(--light); margin-top: 0.4rem; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4rem; }
+
+.mr-legend { display: flex; gap: 1.6rem; font-size: 0.8rem; color: var(--light); margin-bottom: 1rem; }
+.mr-legend i { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.4rem; vertical-align: -1px; }
+.mr-row {
+  display: grid; grid-template-columns: 12.2rem 1fr; gap: 0.8rem;
+  align-items: center; margin-bottom: 0.72rem; font-size: 0.85rem;
+}
+.mr-bars { display: grid; gap: 3px; }
+.mr-bar { height: 0.78rem; display: flex; align-items: center; }
+.mr-bar span { height: 100%; display: block; }
+.mr-bar em {
+  font-style: normal; font-family: 'Space Mono', monospace;
+  font-size: 0.68rem; color: var(--light); margin-left: 0.4rem; white-space: nowrap;
+}
+.c-money { background: var(--ink); opacity: 0.72; }
+.c-risk  { background: var(--gold); }
+
+.group-sum { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 2rem 0; }
+.group-box { border: 0.5px solid var(--rule); background: var(--pale); padding: 1.2rem 1.3rem; }
+.group-box h4 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.08rem; margin-bottom: 0.5rem; color: var(--ink); }
+.group-box p { font-size: 0.88rem; color: var(--light); margin: 0; line-height: 1.55; }
+.group-box b { font-family: 'Space Mono', monospace; color: var(--ink); font-weight: 700; }
+
+.summary {
+  border-left: 3px solid var(--gold);
+  padding: 0.2rem 0 0.2rem 1.4rem;
+  margin: 1.6rem 0 0.4rem; max-width: 680px;
+}
+.summary p { font-size: 0.97rem; line-height: 1.66; color: var(--ink); margin-bottom: 0.8rem; }
+
+.seq-roadmap {
+  margin: 1.8rem 0 0.4rem;
+  padding: 1.15rem 1.35rem;
+  background: var(--pale);
+  border: 0.5px solid var(--rule);
+  border-top: 2px solid var(--gold);
+  max-width: 700px;
+}
+.seq-roadmap-hdr {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.7rem;
+}
+.seq-roadmap ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.88rem;
+  line-height: 1.56;
+  color: var(--ink);
+}
+.seq-roadmap li { margin-bottom: 0.48rem; }
+.seq-roadmap li:last-child { margin-bottom: 0; }
+.seq-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #785932;
+  background: #EFE9E0;
+  padding: 1px 5px;
+  border: 0.5px solid #D9CFC2;
+  margin-right: 4px;
+}
+
+.disclaimer { font-size: 0.8rem; color: var(--light); line-height: 1.6; }
+
+sup.ref-cite { font-size: 0.70rem; line-height: 0; vertical-align: super; margin-left: 1px; }
+sup.ref-cite a {
+  color: var(--gold); text-decoration: none; font-family: 'Space Mono', monospace;
+  font-weight: 700; border-bottom: none; padding: 0 1px; transition: color 0.15s;
+}
+sup.ref-cite a:hover { color: var(--ink); text-decoration: underline; }
+
+.references-block { margin-top: 2.8rem; padding-top: 2rem; border-top: 0.5px solid var(--rule); }
+.ref-list { padding-left: 1.4rem; margin: 1.2rem 0 2rem; font-size: 0.84rem; line-height: 1.6; color: var(--ink); }
+.ref-list li { margin-bottom: 1.1rem; padding-left: 0.3rem; }
+.ref-list li strong { font-family: 'Space Mono', monospace; font-size: 0.80rem; color: var(--ink); }
+.ref-list li em { font-family: 'Playfair Display', serif; font-size: 0.92rem; color: var(--ink); }
+.ref-list li span.ref-meta { display: block; font-size: 0.74rem; color: var(--light); font-family: 'Space Mono', monospace; margin-top: 0.25rem; }
+.ref-list a { color: var(--gold); text-decoration: none; border-bottom: 0.5px solid var(--rule); transition: color 0.15s, border-color 0.15s; }
+.ref-list a:hover { color: var(--ink); border-color: var(--ink); }
+
+@media (max-width: 768px) {
+  .wrap, .wrap--wide { padding: 0 1.25rem; }
+  .two-col, .group-sum { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: 7.5rem 1fr 3.6rem; }
+  .mr-row { grid-template-columns: 1fr; gap: 0.35rem; margin-bottom: 0.9rem; }
+  .mr-bar span { max-width: calc(100% - 6.5rem); }
+  .mr-bar em { font-size: 0.64rem; margin-left: 0.35rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ── Nav ── -->
+<nav>
+  <div class="wrap--wide">
+    <a href="../index.html" class="nav-brand">
+      <img src="../assets/images/MI-icon.png" alt="Merlin Intelligence Logo" class="nav-logo">
+      <span>Merlin Intelligence</span>
+    </a>
+    <span class="nav-sub">
+      <a href="../pages/manifesto.html">Manifesto</a> &nbsp;&middot;&nbsp;
+      <a href="../pages/team.html">Founding Team</a> &nbsp;&middot;&nbsp;
+      <a href="../pages/signals.html">Signal Series</a> &nbsp;&middot;&nbsp;
+      <a href="../pages/macro-research.html" class="active">Global Macro Research</a> &nbsp;&middot;&nbsp;
+      <a href="../pages/open-source.html">Open Source</a>
+    </span>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<div class="hero">
+  <div class="wrap">
+    <span class="hero-eyebrow">Equilibrium Portfolio Series &middot; Part 4 &middot; December 18, 2026</span>
+    <h1 class="hero-headline">
+      Stress testing emerging risks<br><em>before the data exists.</em>
+    </h1>
+    <p class="hero-subtitle">How formal ontologies map cross-asset transmission mechanisms across portfolios and financial institutions—illustrated through a live US Dollar shock.</p>
+    <div class="summary">
+      <p>While institutional attention in 2026 has centered on equity swings, energy geopolitics, and artificial-intelligence capital expenditure, one of the most consequential anomalies of the year has unfolded inside foreign exchange. Through December 17, 2026, the US Dollar Index ETF (<span class="tk">UUP</span>) nearly doubled the S&amp;P 500&rsquo;s return at roughly a third of its volatility and drawdown.</p>
+      <p>Paired with negative daily correlations against nearly every other asset in our macro universe, this exceptional path regularity creates a strong structural incentive for trend-following, carry, and volatility-targeted strategies to accumulate Long USD exposure. Our live December 15 M3 equilibrium portfolio illustrates how concentrated that risk can become: even at its single-sleeve capital cap, <span class="tk">UUP</span> accounts for nearly half of total portfolio risk.</p>
+      <p>This concentration poses a question that historical covariance alone cannot answer—and points to a broader methodological proposition: <strong>formal ontologies can enrich financial stress testing by identifying economically plausible transmission mechanisms that are insufficiently represented in historical observations.</strong> Holding the prescribed Dollar shock constant, two structural scenarios driven by US AI credit stress (<span class="tk">S1</span>) or supply-chain stagflation (<span class="tk">S2</span>) nearly double simulated M3 losses relative to a linear historical-beta benchmark (<span class="tk">S0</span>), while swinging a traditional 60/40 portfolio by nearly fifteen percentage points. Yet the <em>same</em> initial AI credit shock can produce the opposite currency outcome: if global funding and collateral stress dominates (<span class="tk">C1</span>), offshore Dollar liquidity demand lifts <span class="tk">UUP</span> and turns M3 positive—with the direct contribution of <span class="tk">UUP</span> accounting for roughly <strong>95%</strong> of the net simulated performance gap between <span class="tk">S1</span> and <span class="tk">C1</span>. Using our formal <strong>Merlin Intelligence Global Macro ontology</strong> (generated via <em>OLAF</em> and checked with Pellet), we map five cross-domain event sequences across newly scaled financial infrastructure—stablecoins, data-center securitizations, euro-denominated hyperscaler debt, and Strait of Hormuz sulfur bottlenecks—and test how both our live portfolio and broader institutional balance sheets respond.</p>
+    </div>
+    <div class="seq-roadmap">
+      <div class="seq-roadmap-hdr">Five Ontology-Anchored Event Sequences Analyzed in This Article</div>
+      <p style="font-size:0.78rem;color:var(--light);margin:0 0 0.7rem;line-height:1.45;"><strong>Code key:</strong> <span class="tk">S0</span> = linear <strong>S</strong>tatistical baseline (Section 02) &nbsp;&middot;&nbsp; <span class="tk">S1&ndash;S3</span> = adverse Dollar <strong>S</strong>hocks &nbsp;&middot;&nbsp; <span class="tk">C1</span> = <strong>C</strong>redit dislocation / offshore USD squeeze &nbsp;&middot;&nbsp; <span class="tk">P1</span> = <strong>P</strong>eace / constructive de-escalation.</p>
+      <ol>
+        <li><span class="seq-tag">S1</span><strong>AI Wrong-Way Credit Shock, Funding-Currency (EUR) Unwind &amp; Optional Ex-Post FX Escalation:</strong> Circular AI financing cracks trigger simultaneous US equity losses and G10 carry liquidation—lifting funding currencies (EUR first, alongside JPY and CHF), with an optional second-order escalation if unhedged European allocators rush into ex-post FX forward Dollar selling.</li>
+        <li><span class="seq-tag">S2</span><strong>Hormuz Naval Mining &amp; Sulfuric-Acid Stagflation:</strong> Active tanker mining and mineral-refining bottlenecks push cost-push inflation into the historical correlation-flip regime, impairing nominal 60/40 hedges.</li>
+        <li><span class="seq-tag">S3</span><strong>Compound Liquidity Cascade &amp; Systematic Quant Crowding Unwind:</strong> A compound tail scenario in which forced systematic Dollar deleveraging coincides with conditional offshore stablecoin outflows converted out of USD and insurer forced bond liquidation.</li>
+        <li><span class="seq-tag">C1</span><strong>Private-Credit &amp; NBFI Dislocation / Offshore USD Funding Squeeze:</strong> Fringe AI project-debt freezes spread through the corporate refinancing wall, private-credit liquidity mismatches, bank-to-NBFI credit lines, and repo haircut hikes—driving a left-tail Dollar rally.</li>
+        <li><span class="seq-tag">P1</span><strong>Benign Hormuz De-Escalation &amp; Disinflationary Relief:</strong> Multilateral Berlin diplomacy and a pragmatic Israeli transition reopen Hormuz navigation, easing energy and refining inflation and reviving sovereign duration.</li>
+      </ol>
+    </div>
+    <p class="hero-meta">By <a href="../team/francois-oustry.html" style="color: var(--ink); text-decoration: none; border-bottom: 0.5px solid var(--gold);">François Oustry</a> &amp; <a href="../team/marion-schaeffer.html" style="color: var(--ink); text-decoration: none; border-bottom: 0.5px solid var(--gold);">Marion Schaeffer</a> &nbsp;&middot;&nbsp; Merlin Intelligence &nbsp;&middot;&nbsp; Market Close: December 17, 2026 &nbsp;&middot;&nbsp; Published December 18, 2026</p>
+  </div>
+</div>
+
+<!-- ── Section 1: The 2026 Regularity Paradox & Quantitative Macro Crowding ── -->
+<section>
+  <div class="wrap">
+    <span class="sec-label">Section 01 &middot; The 2026 Regularity Paradox</span>
+    <h2 class="section-title">Twice the return of the S&amp;P 500,<br><em>one-third the turbulence.</em></h2>
+    <p>
+      Following our November stress review (<a href="macro-research-2026-11-30.html"><em>When the Spark Hit the Leverage, Credit Spoke Louder Than Equities</em></a>), we step back to examine the dominant risk concentration that 2026&rsquo;s market structure has quietly engineered. Comparing <span class="tk">UUP</span> against <span class="tk">SPY</span> across the year through December 17 (Display 1 and Table 1) reveals not merely outperformance, but a wide gulf in path regularity. While US equities endured double-digit drawdowns and repeated monthly whipsaws to post a modest annual gain, the US Dollar compounded steadily with shallow pullbacks and positive returns in two-thirds of calendar months.
+    </p>
+    <p>
+      Even the nominal leaders of the commodity and sector tape—US Energy (<span class="tk">XLE</span>) and Broad Commodities (<span class="tk">DBC</span>)—extracted a heavy volatility and drawdown toll (Table 1). Measured by risk-adjusted regularity—whether Sharpe ratio or return per unit of maximum drawdown (bars below)—<span class="tk">UUP</span> exhibits the strongest standalone risk-adjusted performance among the risky instruments in our macro universe.
+    </p>
+    <p>
+      <strong>Crucially, a substantial share of <span class="tk">UUP</span>&rsquo;s total return reflects collateral income and carry.</strong> Roughly two-thirds of its 2026 gain came from spot Dollar appreciation (<span class="tk">DXY</span>), while the remaining third reflects US T-bill collateral income, positive FX forward carry against lower-yielding currencies in the DXY basket (led by the euro, yen, sterling, Canadian dollar, krona, and Swiss franc), and fund implementation effects net of fees. In economic terms, 2026&rsquo;s Long USD position combines directional currency exposure with a <strong>low-volatility G10 carry cushion</strong>, distinct from <span class="tk">SHV</span> (which earns short-end yield without currency risk)—lifting its return floor and making it particularly attractive to systematic carry, trend, and volatility-targeted strategies.
+    </p>
+
+    <div class="two-col">
+      <div class="bars">
+        <div class="bars-title">2026 YTD Sharpe Ratio (R<sub>f</sub> = 0, Risky ETFs)</div>
+        <div class="bar-row"><span class="bar-label"><strong>UUP</strong> (US Dollar)</span><div class="bar-track"><div class="bar-fill is-strategy" style="width:100%"></div></div><span class="bar-val"><strong>2.09</strong></span></div>
+        <div class="bar-row"><span class="bar-label">DBC (Commodities)</span><div class="bar-track"><div class="bar-fill" style="width:66.0%"></div></div><span class="bar-val">1.38</span></div>
+        <div class="bar-row"><span class="bar-label">XLE (US Energy)</span><div class="bar-track"><div class="bar-fill" style="width:65.6%"></div></div><span class="bar-val">1.37</span></div>
+        <div class="bar-row"><span class="bar-label">VLU (US Value)</span><div class="bar-track"><div class="bar-fill" style="width:53.1%"></div></div><span class="bar-val">1.11</span></div>
+        <div class="bar-row"><span class="bar-label">XLV (Healthcare)</span><div class="bar-track"><div class="bar-fill" style="width:46.9%"></div></div><span class="bar-val">0.98</span></div>
+        <div class="bar-row"><span class="bar-label">SPY (S&amp;P 500)</span><div class="bar-track"><div class="bar-fill" style="width:23.0%"></div></div><span class="bar-val">0.48</span></div>
+      </div>
+      <div class="bars">
+        <div class="bars-title">2026 Regularity: Return / |MaxDD|</div>
+        <div class="bar-row"><span class="bar-label"><strong>UUP</strong> (US Dollar)</span><div class="bar-track"><div class="bar-fill is-strategy" style="width:100%"></div></div><span class="bar-val"><strong>3.50</strong></span></div>
+        <div class="bar-row"><span class="bar-label">DBC (Commodities)</span><div class="bar-track"><div class="bar-fill" style="width:52.3%"></div></div><span class="bar-val">1.83</span></div>
+        <div class="bar-row"><span class="bar-label">XLE (US Energy)</span><div class="bar-track"><div class="bar-fill" style="width:52.0%"></div></div><span class="bar-val">1.82</span></div>
+        <div class="bar-row"><span class="bar-label">XLV (Healthcare)</span><div class="bar-track"><div class="bar-fill" style="width:44.6%"></div></div><span class="bar-val">1.56</span></div>
+        <div class="bar-row"><span class="bar-label">VLU (US Value)</span><div class="bar-track"><div class="bar-fill" style="width:41.4%"></div></div><span class="bar-val">1.45</span></div>
+        <div class="bar-row"><span class="bar-label">SPY (S&amp;P 500)</span><div class="bar-track"><div class="bar-fill" style="width:15.4%"></div></div><span class="bar-val">0.54</span></div>
+      </div>
+    </div>
+    <p class="bars-note">Total-return adjusted US ETF performance from January 2 through December 17, 2026 (242 trading sessions). Cash T-bills (<span class="tk">SHV</span> +3.42%, 0.20% vol) excluded from risky-asset bar rankings.</p>
+  </div>
+
+  <div class="wrap--wide">
+    <figure class="macro-figure">
+      <div style="background:#FFFFFF;border:0.5px solid #C3B9AC;overflow:hidden;font-family:'Lora',Georgia,serif;color:#14120F;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 18px;background:#F7F4F0;border-bottom:0.5px solid #C3B9AC;">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span style="font-family:'Space Mono',monospace;background:rgba(162,120,68,0.12);color:#A27844;border:0.5px solid #A27844;padding:2px 8px;font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">2026 Regularity Gap</span>
+            <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#14120F;">US Dollar Index (<code style="font-family:'Space Mono',monospace;font-size:11.5px;color:#785932;background:#F5EFE6;padding:1px 5px;border:0.5px solid #C3B9AC;">UUP</code>) vs. S&amp;P 500 (<code style="font-family:'Space Mono',monospace;font-size:11.5px;color:#2C445E;background:#EEF2F6;padding:1px 5px;border:0.5px solid #C3B9AC;">SPY</code>)</span>
+          </div>
+          <span style="font-family:'Space Mono',monospace;font-size:10px;color:#8A7F74;">Jan 2 &ndash; Dec 17, 2026 (242 Sessions &middot; Total Return)</span>
+        </div>
+        <svg viewBox="0 0 920 456" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#FFFFFF;font-family:'Space Mono',monospace;">
+  <style>
+    .ytd-axis { font-size: 9px; fill: #8A7F74; }
+    .ytd-hdr  { font-family: 'Playfair Display', serif; font-size: 12.5px; font-weight: 600; fill: #14120F; }
+    .ytd-grid { stroke: rgba(195,185,172,0.42); stroke-width: 0.6; stroke-dasharray: 3,3; }
+    .ytd-vgrid { stroke: rgba(195,185,172,0.24); stroke-width: 0.5; }
+    .ytd-zero { stroke: #B7ACA0; stroke-width: 1.1; }
+  </style>
+
+  <!-- Panel A Header & Legend -->
+  <text x="56" y="28" class="ytd-hdr">Panel A &middot; 2026 Year-to-Date Cumulative Return (%, Base = Dec. 31, 2025 Close)</text>
+  <g transform="translate(592,18)">
+    <line x1="0" y1="6" x2="18" y2="6" stroke="#A27844" stroke-width="2.8"/>
+    <text x="23" y="9.5" fill="#14120F" font-size="8.8" font-weight="700">UUP (Dollar)</text>
+    <line x1="112" y1="6" x2="130" y2="6" stroke="#2C445E" stroke-width="1.9"/>
+    <text x="135" y="9.5" fill="#2C445E" font-size="8.8" font-weight="700">SPY (S&amp;P 500)</text>
+  </g>
+
+  <!-- Vertical Month Gridlines -->
+  <line x1="59.0" y1="48" x2="59.0" y2="276" class="ytd-vgrid"/>
+  <line x1="59.0" y1="318" x2="59.0" y2="422" class="ytd-vgrid"/>
+  <line x1="119.9" y1="48" x2="119.9" y2="276" class="ytd-vgrid"/>
+  <line x1="119.9" y1="318" x2="119.9" y2="422" class="ytd-vgrid"/>
+  <line x1="177.7" y1="48" x2="177.7" y2="276" class="ytd-vgrid"/>
+  <line x1="177.7" y1="318" x2="177.7" y2="422" class="ytd-vgrid"/>
+  <line x1="244.6" y1="48" x2="244.6" y2="276" class="ytd-vgrid"/>
+  <line x1="244.6" y1="318" x2="244.6" y2="422" class="ytd-vgrid"/>
+  <line x1="308.4" y1="48" x2="308.4" y2="276" class="ytd-vgrid"/>
+  <line x1="308.4" y1="318" x2="308.4" y2="422" class="ytd-vgrid"/>
+  <line x1="369.3" y1="48" x2="369.3" y2="276" class="ytd-vgrid"/>
+  <line x1="369.3" y1="318" x2="369.3" y2="422" class="ytd-vgrid"/>
+  <line x1="433.1" y1="48" x2="433.1" y2="276" class="ytd-vgrid"/>
+  <line x1="433.1" y1="318" x2="433.1" y2="422" class="ytd-vgrid"/>
+  <line x1="500.0" y1="48" x2="500.0" y2="276" class="ytd-vgrid"/>
+  <line x1="500.0" y1="318" x2="500.0" y2="422" class="ytd-vgrid"/>
+  <line x1="563.9" y1="48" x2="563.9" y2="276" class="ytd-vgrid"/>
+  <line x1="563.9" y1="318" x2="563.9" y2="422" class="ytd-vgrid"/>
+  <line x1="627.8" y1="48" x2="627.8" y2="276" class="ytd-vgrid"/>
+  <line x1="627.8" y1="318" x2="627.8" y2="422" class="ytd-vgrid"/>
+  <line x1="694.7" y1="48" x2="694.7" y2="276" class="ytd-vgrid"/>
+  <line x1="694.7" y1="318" x2="694.7" y2="422" class="ytd-vgrid"/>
+  <line x1="755.5" y1="48" x2="755.5" y2="276" class="ytd-vgrid"/>
+  <line x1="755.5" y1="318" x2="755.5" y2="422" class="ytd-vgrid"/>
+
+  <!-- Panel A Horizontal Gridlines -->
+  <line x1="56" y1="276.0" x2="792" y2="276.0" class="ytd-grid"/><text x="48" y="279.5" text-anchor="end" class="ytd-axis">-10%</text>
+  <line x1="56" y1="235.3" x2="792" y2="235.3" class="ytd-grid"/><text x="48" y="238.8" text-anchor="end" class="ytd-axis">-5%</text>
+  <line x1="56" y1="194.6" x2="792" y2="194.6" class="ytd-zero"/><text x="48" y="198.1" text-anchor="end" class="ytd-axis">0%</text>
+  <line x1="56" y1="153.9" x2="792" y2="153.9" class="ytd-grid"/><text x="48" y="157.4" text-anchor="end" class="ytd-axis">+5%</text>
+  <line x1="56" y1="113.1" x2="792" y2="113.1" class="ytd-grid"/><text x="48" y="116.6" text-anchor="end" class="ytd-axis">+10%</text>
+  <line x1="56" y1="72.4" x2="792" y2="72.4" class="ytd-grid"/><text x="48" y="75.9" text-anchor="end" class="ytd-axis">+15%</text>
+
+  <!-- Panel A Series -->
+  <polyline fill="none" stroke="#2C445E" stroke-width="1.65" stroke-linejoin="round" opacity="0.88" points="56.0,194.6 59.0,193.1 62.1,187.6 65.1,182.8 68.2,185.4 71.2,185.5 74.2,180.1 77.3,178.8 80.3,180.4 83.4,184.5 86.4,182.2 89.5,182.9 92.5,199.8 95.5,190.4 98.6,186.1 101.6,185.8 104.7,181.7 107.7,178.4 110.7,178.5 113.8,180.1 116.8,182.6 119.9,178.5 122.9,185.5 126.0,189.5 129.0,199.7 132.0,184.2 135.1,180.2 138.1,182.4 141.2,182.6 144.2,195.3 147.2,194.8 150.3,193.5 153.3,189.4 156.4,191.5 159.4,185.6 162.4,194.0 165.5,188.1 168.5,181.2 171.6,185.8 174.6,189.7 177.7,189.2 180.7,196.5 183.7,190.7 186.8,195.3 189.8,206.0 192.9,198.9 195.9,200.2 198.9,201.2 202.0,213.5 205.0,218.0 208.1,210.0 211.1,207.9 214.1,219.0 217.2,221.0 220.2,232.3 223.3,224.1 226.3,226.8 229.4,222.4 232.4,236.4 235.4,249.6 238.5,252.2 241.5,230.2 244.6,224.3 247.6,223.6 250.6,219.9 253.7,219.5 256.7,199.4 259.8,194.8 262.8,195.3 265.9,187.3 268.9,177.3 271.9,170.8 275.0,168.7 278.0,158.6 281.1,160.3 284.1,165.8 287.1,157.3 290.2,160.6 293.2,154.0 296.3,152.5 299.3,156.7 302.3,156.8 305.4,148.4 308.4,146.0 311.5,149.1 314.5,142.2 317.6,130.2 320.6,132.9 323.6,125.7 326.7,123.6 329.7,125.0 332.8,120.0 335.8,113.0 338.8,123.8 341.9,124.4 344.9,130.3 348.0,121.3 351.0,119.5 354.0,116.1 357.1,110.1 360.1,110.3 363.2,105.3 366.2,103.1 369.3,100.6 372.3,99.4 375.3,105.8 378.4,102.3 381.4,125.7 384.5,123.7 387.5,126.3 390.5,140.3 393.6,125.5 396.6,120.7 399.7,105.0 402.7,110.4 405.8,121.7 408.8,112.4 411.8,115.3 414.9,128.2 417.9,128.6 421.0,127.4 424.0,133.7 427.0,119.3 430.1,112.4 433.1,113.6 436.2,114.8 439.2,107.0 442.2,111.3 445.3,114.0 448.3,106.5 451.4,102.6 454.4,109.5 457.5,106.3 460.5,102.7 463.5,107.7 466.6,116.6 469.6,118.0 472.7,110.6 475.7,111.6 478.7,122.7 481.8,121.8 484.8,121.6 487.9,119.5 490.9,133.2 494.0,118.5 497.0,112.1 500.0,99.3 503.1,82.9 506.1,84.8 509.2,86.2 512.2,80.6 515.2,80.9 518.3,83.8 521.3,81.5 524.4,75.0 527.4,76.9 530.4,81.3 533.5,87.6 536.5,85.6 539.6,93.4 542.6,89.6 545.7,92.3 548.7,89.4 551.7,89.2 554.8,83.2 557.8,85.3 560.9,88.0 563.9,94.4 566.9,90.3 570.0,80.7 573.0,84.3 576.1,89.4 579.1,93.6 582.1,99.1 585.2,91.4 588.2,95.5 591.3,99.6 594.3,103.7 597.4,93.4 600.4,92.2 603.4,78.0 606.5,78.1 609.5,84.8 612.6,85.6 615.6,80.6 618.6,87.5 621.7,89.2 624.7,91.1 627.8,89.4 630.8,82.6 633.9,76.4 636.9,71.3 639.9,73.5 643.0,77.5 646.0,71.9 649.1,72.5 652.1,72.6 655.1,82.7 658.2,80.1 661.2,90.3 664.3,86.4 667.3,83.4 670.3,78.5 673.4,89.5 676.4,94.3 679.5,87.8 682.5,82.6 685.6,79.4 688.6,83.0 691.6,99.4 694.7,103.8 697.7,101.0 700.8,86.1 703.8,126.7 706.8,124.0 709.9,103.0 712.9,106.4 716.0,94.5 719.0,97.7 722.0,101.0 725.1,118.4 728.1,127.4 731.2,130.1 734.2,147.4 737.3,178.7 740.3,139.6 743.3,143.9 746.4,146.4 749.4,132.4 752.5,126.8 755.5,119.5 758.5,119.7 761.6,119.3 764.6,132.7 767.7,141.0 770.7,137.1 773.8,136.7 776.8,162.2 779.8,160.1 782.9,169.5 785.9,180.2 789.0,171.1 792.0,143.4"/>
+  <polyline fill="none" stroke="#A27844" stroke-width="2.7" stroke-linejoin="round" points="56.0,194.6 59.0,192.2 62.1,193.4 65.1,190.7 68.2,189.5 71.2,187.3 74.2,185.5 77.3,187.0 80.3,184.9 83.4,185.5 86.4,182.5 89.5,182.5 92.5,189.1 95.5,187.3 98.6,191.0 101.6,198.2 104.7,202.1 107.7,211.4 110.7,206.6 113.8,207.8 116.8,200.0 119.9,195.8 122.9,197.9 126.0,195.2 129.0,192.8 132.0,195.2 135.1,201.8 138.1,201.5 141.2,200.6 144.2,200.9 147.2,200.9 150.3,198.2 153.3,193.1 156.4,191.9 159.4,192.8 162.4,192.8 165.5,192.2 168.5,193.1 171.6,192.5 174.6,193.1 177.7,185.5 180.7,181.6 183.7,183.1 186.8,181.0 189.8,181.3 192.9,181.6 195.9,181.9 198.9,178.9 202.0,175.0 205.0,168.7 208.1,173.5 211.1,175.0 214.1,169.9 217.2,178.0 220.2,175.0 223.3,178.6 226.3,175.9 229.4,174.4 232.4,171.1 235.4,170.2 238.5,166.0 241.5,172.0 244.6,173.5 247.6,169.6 250.6,170.5 253.7,172.9 256.7,179.5 259.8,181.0 262.8,182.2 265.9,184.0 268.9,185.8 271.9,186.7 275.0,184.3 278.0,184.6 281.1,185.8 284.1,181.3 287.1,181.0 290.2,179.5 293.2,181.0 296.3,181.9 299.3,179.5 302.3,177.1 305.4,184.6 308.4,183.1 311.5,181.0 314.5,180.4 317.6,184.9 320.6,183.1 323.6,185.2 326.7,184.9 329.7,181.9 332.8,180.1 335.8,176.8 338.8,172.3 341.9,174.4 344.9,171.7 348.0,173.5 351.0,173.5 354.0,172.3 357.1,172.9 360.1,172.9 363.2,174.4 366.2,175.6 369.3,172.6 372.3,172.6 375.3,169.6 378.4,170.2 381.4,164.7 384.5,164.4 387.5,165.0 390.5,163.8 393.6,166.9 396.6,166.9 399.7,166.3 402.7,167.5 405.8,159.9 408.8,156.3 411.8,154.5 414.9,151.8 417.9,149.4 421.0,150.9 424.0,151.5 427.0,154.2 430.1,153.0 433.1,150.6 436.2,155.1 439.2,155.7 442.2,153.3 445.3,154.5 448.3,154.5 451.4,153.6 454.4,150.3 457.5,153.6 460.5,157.8 463.5,155.1 466.6,155.4 469.6,153.6 472.7,150.9 475.7,151.8 478.7,148.5 481.8,147.9 484.8,147.3 487.9,147.9 490.9,152.7 494.0,161.1 497.0,160.2 500.0,160.2 503.1,160.5 506.1,162.6 509.2,159.6 512.2,163.2 515.2,161.1 518.3,161.1 521.3,159.3 524.4,159.9 527.4,162.0 530.4,162.3 533.5,161.1 536.5,169.0 539.6,168.1 542.6,168.4 545.7,166.6 548.7,167.2 551.7,164.7 554.8,164.7 557.8,159.9 560.9,161.7 563.9,159.0 566.9,160.2 570.0,165.0 573.0,162.9 576.1,165.7 579.1,166.0 582.1,164.4 585.2,163.2 588.2,160.2 591.3,158.7 594.3,153.3 597.4,153.9 600.4,153.6 603.4,150.9 606.5,150.9 609.5,145.8 612.6,144.6 615.6,146.7 618.6,144.3 621.7,142.8 624.7,142.2 627.8,136.4 630.8,138.5 633.9,135.5 636.9,138.2 639.9,134.0 643.0,135.8 646.0,134.6 649.1,131.3 652.1,134.6 655.1,131.6 658.2,135.2 661.2,137.6 664.3,135.2 667.3,138.2 670.3,137.6 673.4,138.2 676.4,136.4 679.5,134.9 682.5,131.6 685.6,133.4 688.6,134.0 691.6,135.2 694.7,136.4 697.7,134.9 700.8,138.2 703.8,137.6 706.8,131.3 709.9,136.1 712.9,130.7 716.0,124.7 719.0,122.6 722.0,120.2 725.1,118.4 728.1,119.0 731.2,116.5 734.2,116.2 737.3,116.5 740.3,111.7 743.3,116.2 746.4,117.1 749.4,113.5 752.5,110.2 755.5,107.8 758.5,106.3 761.6,103.9 764.6,104.8 767.7,107.2 770.7,106.6 773.8,107.5 776.8,97.0 779.8,100.0 782.9,96.1 785.9,97.3 789.0,90.0 792.0,94.9"/>
+
+  <!-- Panel A Endpoint Callout Pills -->
+  <circle cx="792.0" cy="94.9" r="3.6" fill="#A27844" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="800" y="86.4" width="110" height="17" rx="2.5" fill="#A27844"/>
+  <text x="855" y="97.9" text-anchor="middle" fill="#FFFFFF" font-size="8.3" font-weight="700">UUP +12.25%</text>
+
+  <circle cx="792.0" cy="143.4" r="3.2" fill="#2C445E"/>
+  <rect x="800" y="134.9" width="110" height="17" rx="2.5" fill="#EEF2F6" stroke="#2C445E" stroke-width="0.8"/>
+  <text x="855" y="146.4" text-anchor="middle" fill="#2C445E" font-size="8.3" font-weight="700">SPY  +6.28%</text>
+
+  <!-- Regularity Callout Box inside Panel A -->
+  <rect x="68" y="54" width="234" height="44" rx="2.5" fill="#FAF8F5" stroke="#DFD4C3" stroke-width="0.9"/>
+  <text x="78" y="70" fill="#785932" font-size="8.0" font-weight="700">UUP: 5.83% Vol · 2.09 Sharpe · 8/12 Pos. Mos.</text>
+  <text x="78" y="86" fill="#2C445E" font-size="8.0" font-weight="700">SPY: 16.00% Vol · 0.48 Sharpe · 5/12 Pos. Mos.</text>
+
+  <!-- Panel B Header -->
+  <text x="56" y="306" class="ytd-hdr">Panel B &middot; 2026 YTD Underwater Drawdown (% from Running Peak)</text>
+
+  <!-- Panel B Horizontal Gridlines -->
+  <line x1="56" y1="318.0" x2="792" y2="318.0" class="ytd-zero"/><text x="48" y="321.5" text-anchor="end" class="ytd-axis">0%</text>
+  <line x1="56" y1="352.7" x2="792" y2="352.7" class="ytd-grid"/><text x="48" y="356.2" text-anchor="end" class="ytd-axis">-4%</text>
+  <line x1="56" y1="387.3" x2="792" y2="387.3" class="ytd-grid"/><text x="48" y="390.8" text-anchor="end" class="ytd-axis">-8%</text>
+  <line x1="56" y1="422.0" x2="792" y2="422.0" class="ytd-grid"/><text x="48" y="425.5" text-anchor="end" class="ytd-axis">-12%</text>
+
+  <!-- Panel B Drawdown Areas & Polylines -->
+  <path d="M 56.0,318.0 L 56.0,318.0 L 59.0,318.0 L 62.1,318.0 L 65.1,318.0 L 68.2,320.8 L 71.2,320.9 L 74.2,318.0 L 77.3,318.0 L 80.3,319.7 L 83.4,324.0 L 86.4,321.6 L 89.5,322.4 L 92.5,339.9 L 95.5,330.2 L 98.6,325.7 L 101.6,325.4 L 104.7,321.0 L 107.7,318.0 L 110.7,318.1 L 113.8,319.8 L 116.8,322.4 L 119.9,318.1 L 122.9,325.4 L 126.0,329.6 L 129.0,340.3 L 132.0,324.1 L 135.1,319.9 L 138.1,322.2 L 141.2,322.4 L 144.2,335.7 L 147.2,335.1 L 150.3,333.8 L 153.3,329.5 L 156.4,331.7 L 159.4,325.6 L 162.4,334.3 L 165.5,328.1 L 168.5,320.9 L 171.6,325.7 L 174.6,329.8 L 177.7,329.4 L 180.7,336.9 L 183.7,330.9 L 186.8,335.7 L 189.8,346.8 L 192.9,339.5 L 195.9,340.8 L 198.9,341.9 L 202.0,354.7 L 205.0,359.4 L 208.1,351.0 L 211.1,348.8 L 214.1,360.4 L 217.2,362.5 L 220.2,374.3 L 223.3,365.8 L 226.3,368.5 L 229.4,364.0 L 232.4,378.6 L 235.4,392.4 L 238.5,395.0 L 241.5,372.0 L 244.6,365.9 L 247.6,365.2 L 250.6,361.3 L 253.7,361.0 L 256.7,340.0 L 259.8,335.1 L 262.8,335.7 L 265.9,327.4 L 268.9,318.0 L 271.9,318.0 L 275.0,318.0 L 278.0,318.0 L 281.1,319.7 L 284.1,325.4 L 287.1,318.0 L 290.2,321.4 L 293.2,318.0 L 296.3,318.0 L 299.3,322.2 L 302.3,322.4 L 305.4,318.0 L 308.4,318.0 L 311.5,321.2 L 314.5,318.0 L 317.6,318.0 L 320.6,320.7 L 323.6,318.0 L 326.7,318.0 L 329.7,319.3 L 332.8,318.0 L 335.8,318.0 L 338.8,328.4 L 341.9,329.0 L 344.9,334.7 L 348.0,326.0 L 351.0,324.3 L 354.0,320.9 L 357.1,318.0 L 360.1,318.2 L 363.2,318.0 L 366.2,318.0 L 369.3,318.0 L 372.3,318.0 L 375.3,324.1 L 378.4,320.8 L 381.4,343.1 L 384.5,341.2 L 387.5,343.7 L 390.5,357.0 L 393.6,342.9 L 396.6,338.3 L 399.7,323.4 L 402.7,328.5 L 405.8,339.2 L 408.8,330.4 L 411.8,333.1 L 414.9,345.5 L 417.9,345.9 L 421.0,344.7 L 424.0,350.7 L 427.0,337.0 L 430.1,330.4 L 433.1,331.6 L 436.2,332.7 L 439.2,325.3 L 442.2,329.3 L 445.3,332.0 L 448.3,324.8 L 451.4,321.1 L 454.4,327.7 L 457.5,324.6 L 460.5,321.2 L 463.5,325.9 L 466.6,334.4 L 469.6,335.8 L 472.7,328.7 L 475.7,329.7 L 478.7,340.2 L 481.8,339.4 L 484.8,339.2 L 487.9,337.2 L 490.9,350.2 L 494.0,336.2 L 497.0,330.1 L 500.0,318.0 L 503.1,318.0 L 506.1,319.7 L 509.2,321.1 L 512.2,318.0 L 515.2,318.3 L 518.3,321.0 L 521.3,318.9 L 524.4,318.0 L 527.4,319.7 L 530.4,323.8 L 533.5,329.6 L 536.5,327.8 L 539.6,335.0 L 542.6,331.5 L 545.7,334.1 L 548.7,331.3 L 551.7,331.1 L 554.8,325.6 L 557.8,327.5 L 560.9,330.1 L 563.9,335.9 L 566.9,332.2 L 570.0,323.2 L 573.0,326.6 L 576.1,331.3 L 579.1,335.2 L 582.1,340.3 L 585.2,333.1 L 588.2,336.9 L 591.3,340.8 L 594.3,344.5 L 597.4,335.0 L 600.4,333.9 L 603.4,320.7 L 606.5,320.9 L 609.5,327.1 L 612.6,327.8 L 615.6,323.1 L 618.6,329.6 L 621.7,331.1 L 624.7,332.9 L 627.8,331.4 L 630.8,325.1 L 633.9,319.3 L 636.9,318.0 L 639.9,320.1 L 643.0,323.7 L 646.0,318.6 L 649.1,319.1 L 652.1,319.2 L 655.1,328.6 L 658.2,326.1 L 661.2,335.6 L 664.3,332.0 L 667.3,329.2 L 670.3,324.7 L 673.4,334.8 L 676.4,339.3 L 679.5,333.3 L 682.5,328.5 L 685.6,325.5 L 688.6,328.8 L 691.6,344.0 L 694.7,348.0 L 697.7,345.5 L 700.8,331.7 L 703.8,369.3 L 706.8,366.7 L 709.9,347.4 L 712.9,350.4 L 716.0,339.4 L 719.0,342.4 L 722.0,345.5 L 725.1,361.5 L 728.1,369.9 L 731.2,372.4 L 734.2,388.3 L 737.3,417.3 L 740.3,381.2 L 743.3,385.1 L 746.4,387.4 L 749.4,374.5 L 752.5,369.4 L 755.5,362.5 L 758.5,362.8 L 761.6,362.4 L 764.6,374.7 L 767.7,382.5 L 770.7,378.9 L 773.8,378.4 L 776.8,402.1 L 779.8,400.1 L 782.9,408.8 L 785.9,418.7 L 789.0,410.3 L 792.0,384.7 L 792.0,318.0 Z" fill="rgba(44,68,94,0.10)"/>
+  <path d="M 56.0,318.0 L 56.0,318.0 L 59.0,318.0 L 62.1,319.3 L 65.1,318.0 L 68.2,318.0 L 71.2,318.0 L 74.2,318.0 L 77.3,319.6 L 80.3,318.0 L 83.4,318.6 L 86.4,318.0 L 89.5,318.0 L 92.5,325.0 L 95.5,323.1 L 98.6,326.8 L 101.6,334.4 L 104.7,338.5 L 107.7,348.3 L 110.7,343.3 L 113.8,344.5 L 116.8,336.3 L 119.9,331.9 L 122.9,334.1 L 126.0,331.3 L 129.0,328.7 L 132.0,331.3 L 135.1,338.2 L 138.1,337.9 L 141.2,337.0 L 144.2,337.3 L 147.2,337.3 L 150.3,334.4 L 153.3,329.1 L 156.4,327.8 L 159.4,328.7 L 162.4,328.7 L 165.5,328.1 L 168.5,329.1 L 171.6,328.4 L 174.6,329.1 L 177.7,321.2 L 180.7,318.0 L 183.7,319.6 L 186.8,318.0 L 189.8,318.3 L 192.9,318.6 L 195.9,318.9 L 198.9,318.0 L 202.0,318.0 L 205.0,318.0 L 208.1,323.0 L 211.1,324.5 L 214.1,319.2 L 217.2,327.6 L 220.2,324.5 L 223.3,328.3 L 226.3,325.5 L 229.4,323.9 L 232.4,320.5 L 235.4,319.6 L 238.5,318.0 L 241.5,324.2 L 244.6,325.7 L 247.6,321.7 L 250.6,322.6 L 253.7,325.1 L 256.7,331.9 L 259.8,333.5 L 262.8,334.7 L 265.9,336.6 L 268.9,338.4 L 271.9,339.4 L 275.0,336.9 L 278.0,337.2 L 281.1,338.4 L 284.1,333.8 L 287.1,333.5 L 290.2,331.9 L 293.2,333.5 L 296.3,334.4 L 299.3,331.9 L 302.3,329.5 L 305.4,337.2 L 308.4,335.7 L 311.5,333.5 L 314.5,332.9 L 317.6,337.5 L 320.6,335.7 L 323.6,337.8 L 326.7,337.5 L 329.7,334.4 L 332.8,332.6 L 335.8,329.2 L 338.8,324.5 L 341.9,326.7 L 344.9,323.9 L 348.0,325.7 L 351.0,325.7 L 354.0,324.5 L 357.1,325.1 L 360.1,325.1 L 363.2,326.7 L 366.2,327.9 L 369.3,324.8 L 372.3,324.8 L 375.3,321.7 L 378.4,322.3 L 381.4,318.0 L 384.5,318.0 L 387.5,318.6 L 390.5,318.0 L 393.6,321.1 L 396.6,321.1 L 399.7,320.5 L 402.7,321.7 L 405.8,318.0 L 408.8,318.0 L 411.8,318.0 L 414.9,318.0 L 417.9,318.0 L 421.0,319.5 L 424.0,320.1 L 427.0,322.9 L 430.1,321.6 L 433.1,319.2 L 436.2,323.8 L 439.2,324.4 L 442.2,321.9 L 445.3,323.2 L 448.3,323.2 L 451.4,322.3 L 454.4,318.9 L 457.5,322.3 L 460.5,326.5 L 463.5,323.8 L 466.6,324.1 L 469.6,322.3 L 472.7,319.5 L 475.7,320.4 L 478.7,318.0 L 481.8,318.0 L 484.8,318.0 L 487.9,318.6 L 490.9,323.5 L 494.0,331.9 L 497.0,331.0 L 500.0,331.0 L 503.1,331.3 L 506.1,333.5 L 509.2,330.4 L 512.2,334.1 L 515.2,331.9 L 518.3,331.9 L 521.3,330.1 L 524.4,330.7 L 527.4,332.8 L 530.4,333.2 L 533.5,331.9 L 536.5,339.8 L 539.6,338.9 L 542.6,339.2 L 545.7,337.4 L 548.7,338.0 L 551.7,335.6 L 554.8,335.6 L 557.8,330.7 L 560.9,332.5 L 563.9,329.8 L 566.9,331.0 L 570.0,335.9 L 573.0,333.8 L 576.1,336.5 L 579.1,336.8 L 582.1,335.3 L 585.2,334.1 L 588.2,331.0 L 591.3,329.5 L 594.3,324.1 L 597.4,324.7 L 600.4,324.4 L 603.4,321.6 L 606.5,321.6 L 609.5,318.0 L 612.6,318.0 L 615.6,320.1 L 618.6,318.0 L 621.7,318.0 L 624.7,318.0 L 627.8,318.0 L 630.8,320.1 L 633.9,318.0 L 636.9,320.7 L 639.9,318.0 L 643.0,319.8 L 646.0,318.6 L 649.1,318.0 L 652.1,321.3 L 655.1,318.3 L 658.2,321.9 L 661.2,324.2 L 664.3,321.9 L 667.3,324.8 L 670.3,324.2 L 673.4,324.8 L 676.4,323.1 L 679.5,321.6 L 682.5,318.3 L 685.6,320.1 L 688.6,320.7 L 691.6,321.9 L 694.7,323.1 L 697.7,321.6 L 700.8,324.8 L 703.8,324.2 L 706.8,318.0 L 709.9,322.8 L 712.9,318.0 L 716.0,318.0 L 719.0,318.0 L 722.0,318.0 L 725.1,318.0 L 728.1,318.6 L 731.2,318.0 L 734.2,318.0 L 737.3,318.3 L 740.3,318.0 L 743.3,322.4 L 746.4,323.2 L 749.4,319.7 L 752.5,318.0 L 755.5,318.0 L 758.5,318.0 L 761.6,318.0 L 764.6,318.9 L 767.7,321.2 L 770.7,320.6 L 773.8,321.5 L 776.8,318.0 L 779.8,320.9 L 782.9,318.0 L 785.9,319.1 L 789.0,318.0 L 792.0,322.5 L 792.0,318.0 Z" fill="rgba(162,120,68,0.22)"/>
+  <polyline fill="none" stroke="#2C445E" stroke-width="1.45" stroke-linejoin="round" opacity="0.86" points="56.0,318.0 59.0,318.0 62.1,318.0 65.1,318.0 68.2,320.8 71.2,320.9 74.2,318.0 77.3,318.0 80.3,319.7 83.4,324.0 86.4,321.6 89.5,322.4 92.5,339.9 95.5,330.2 98.6,325.7 101.6,325.4 104.7,321.0 107.7,318.0 110.7,318.1 113.8,319.8 116.8,322.4 119.9,318.1 122.9,325.4 126.0,329.6 129.0,340.3 132.0,324.1 135.1,319.9 138.1,322.2 141.2,322.4 144.2,335.7 147.2,335.1 150.3,333.8 153.3,329.5 156.4,331.7 159.4,325.6 162.4,334.3 165.5,328.1 168.5,320.9 171.6,325.7 174.6,329.8 177.7,329.4 180.7,336.9 183.7,330.9 186.8,335.7 189.8,346.8 192.9,339.5 195.9,340.8 198.9,341.9 202.0,354.7 205.0,359.4 208.1,351.0 211.1,348.8 214.1,360.4 217.2,362.5 220.2,374.3 223.3,365.8 226.3,368.5 229.4,364.0 232.4,378.6 235.4,392.4 238.5,395.0 241.5,372.0 244.6,365.9 247.6,365.2 250.6,361.3 253.7,361.0 256.7,340.0 259.8,335.1 262.8,335.7 265.9,327.4 268.9,318.0 271.9,318.0 275.0,318.0 278.0,318.0 281.1,319.7 284.1,325.4 287.1,318.0 290.2,321.4 293.2,318.0 296.3,318.0 299.3,322.2 302.3,322.4 305.4,318.0 308.4,318.0 311.5,321.2 314.5,318.0 317.6,318.0 320.6,320.7 323.6,318.0 326.7,318.0 329.7,319.3 332.8,318.0 335.8,318.0 338.8,328.4 341.9,329.0 344.9,334.7 348.0,326.0 351.0,324.3 354.0,320.9 357.1,318.0 360.1,318.2 363.2,318.0 366.2,318.0 369.3,318.0 372.3,318.0 375.3,324.1 378.4,320.8 381.4,343.1 384.5,341.2 387.5,343.7 390.5,357.0 393.6,342.9 396.6,338.3 399.7,323.4 402.7,328.5 405.8,339.2 408.8,330.4 411.8,333.1 414.9,345.5 417.9,345.9 421.0,344.7 424.0,350.7 427.0,337.0 430.1,330.4 433.1,331.6 436.2,332.7 439.2,325.3 442.2,329.3 445.3,332.0 448.3,324.8 451.4,321.1 454.4,327.7 457.5,324.6 460.5,321.2 463.5,325.9 466.6,334.4 469.6,335.8 472.7,328.7 475.7,329.7 478.7,340.2 481.8,339.4 484.8,339.2 487.9,337.2 490.9,350.2 494.0,336.2 497.0,330.1 500.0,318.0 503.1,318.0 506.1,319.7 509.2,321.1 512.2,318.0 515.2,318.3 518.3,321.0 521.3,318.9 524.4,318.0 527.4,319.7 530.4,323.8 533.5,329.6 536.5,327.8 539.6,335.0 542.6,331.5 545.7,334.1 548.7,331.3 551.7,331.1 554.8,325.6 557.8,327.5 560.9,330.1 563.9,335.9 566.9,332.2 570.0,323.2 573.0,326.6 576.1,331.3 579.1,335.2 582.1,340.3 585.2,333.1 588.2,336.9 591.3,340.8 594.3,344.5 597.4,335.0 600.4,333.9 603.4,320.7 606.5,320.9 609.5,327.1 612.6,327.8 615.6,323.1 618.6,329.6 621.7,331.1 624.7,332.9 627.8,331.4 630.8,325.1 633.9,319.3 636.9,318.0 639.9,320.1 643.0,323.7 646.0,318.6 649.1,319.1 652.1,319.2 655.1,328.6 658.2,326.1 661.2,335.6 664.3,332.0 667.3,329.2 670.3,324.7 673.4,334.8 676.4,339.3 679.5,333.3 682.5,328.5 685.6,325.5 688.6,328.8 691.6,344.0 694.7,348.0 697.7,345.5 700.8,331.7 703.8,369.3 706.8,366.7 709.9,347.4 712.9,350.4 716.0,339.4 719.0,342.4 722.0,345.5 725.1,361.5 728.1,369.9 731.2,372.4 734.2,388.3 737.3,417.3 740.3,381.2 743.3,385.1 746.4,387.4 749.4,374.5 752.5,369.4 755.5,362.5 758.5,362.8 761.6,362.4 764.6,374.7 767.7,382.5 770.7,378.9 773.8,378.4 776.8,402.1 779.8,400.1 782.9,408.8 785.9,418.7 789.0,410.3 792.0,384.7"/>
+  <polyline fill="none" stroke="#A27844" stroke-width="2.2" stroke-linejoin="round" points="56.0,318.0 59.0,318.0 62.1,319.3 65.1,318.0 68.2,318.0 71.2,318.0 74.2,318.0 77.3,319.6 80.3,318.0 83.4,318.6 86.4,318.0 89.5,318.0 92.5,325.0 95.5,323.1 98.6,326.8 101.6,334.4 104.7,338.5 107.7,348.3 110.7,343.3 113.8,344.5 116.8,336.3 119.9,331.9 122.9,334.1 126.0,331.3 129.0,328.7 132.0,331.3 135.1,338.2 138.1,337.9 141.2,337.0 144.2,337.3 147.2,337.3 150.3,334.4 153.3,329.1 156.4,327.8 159.4,328.7 162.4,328.7 165.5,328.1 168.5,329.1 171.6,328.4 174.6,329.1 177.7,321.2 180.7,318.0 183.7,319.6 186.8,318.0 189.8,318.3 192.9,318.6 195.9,318.9 198.9,318.0 202.0,318.0 205.0,318.0 208.1,323.0 211.1,324.5 214.1,319.2 217.2,327.6 220.2,324.5 223.3,328.3 226.3,325.5 229.4,323.9 232.4,320.5 235.4,319.6 238.5,318.0 241.5,324.2 244.6,325.7 247.6,321.7 250.6,322.6 253.7,325.1 256.7,331.9 259.8,333.5 262.8,334.7 265.9,336.6 268.9,338.4 271.9,339.4 275.0,336.9 278.0,337.2 281.1,338.4 284.1,333.8 287.1,333.5 290.2,331.9 293.2,333.5 296.3,334.4 299.3,331.9 302.3,329.5 305.4,337.2 308.4,335.7 311.5,333.5 314.5,332.9 317.6,337.5 320.6,335.7 323.6,337.8 326.7,337.5 329.7,334.4 332.8,332.6 335.8,329.2 338.8,324.5 341.9,326.7 344.9,323.9 348.0,325.7 351.0,325.7 354.0,324.5 357.1,325.1 360.1,325.1 363.2,326.7 366.2,327.9 369.3,324.8 372.3,324.8 375.3,321.7 378.4,322.3 381.4,318.0 384.5,318.0 387.5,318.6 390.5,318.0 393.6,321.1 396.6,321.1 399.7,320.5 402.7,321.7 405.8,318.0 408.8,318.0 411.8,318.0 414.9,318.0 417.9,318.0 421.0,319.5 424.0,320.1 427.0,322.9 430.1,321.6 433.1,319.2 436.2,323.8 439.2,324.4 442.2,321.9 445.3,323.2 448.3,323.2 451.4,322.3 454.4,318.9 457.5,322.3 460.5,326.5 463.5,323.8 466.6,324.1 469.6,322.3 472.7,319.5 475.7,320.4 478.7,318.0 481.8,318.0 484.8,318.0 487.9,318.6 490.9,323.5 494.0,331.9 497.0,331.0 500.0,331.0 503.1,331.3 506.1,333.5 509.2,330.4 512.2,334.1 515.2,331.9 518.3,331.9 521.3,330.1 524.4,330.7 527.4,332.8 530.4,333.2 533.5,331.9 536.5,339.8 539.6,338.9 542.6,339.2 545.7,337.4 548.7,338.0 551.7,335.6 554.8,335.6 557.8,330.7 560.9,332.5 563.9,329.8 566.9,331.0 570.0,335.9 573.0,333.8 576.1,336.5 579.1,336.8 582.1,335.3 585.2,334.1 588.2,331.0 591.3,329.5 594.3,324.1 597.4,324.7 600.4,324.4 603.4,321.6 606.5,321.6 609.5,318.0 612.6,318.0 615.6,320.1 618.6,318.0 621.7,318.0 624.7,318.0 627.8,318.0 630.8,320.1 633.9,318.0 636.9,320.7 639.9,318.0 643.0,319.8 646.0,318.6 649.1,318.0 652.1,321.3 655.1,318.3 658.2,321.9 661.2,324.2 664.3,321.9 667.3,324.8 670.3,324.2 673.4,324.8 676.4,323.1 679.5,321.6 682.5,318.3 685.6,320.1 688.6,320.7 691.6,321.9 694.7,323.1 697.7,321.6 700.8,324.8 703.8,324.2 706.8,318.0 709.9,322.8 712.9,318.0 716.0,318.0 719.0,318.0 722.0,318.0 725.1,318.0 728.1,318.6 731.2,318.0 734.2,318.0 737.3,318.3 740.3,318.0 743.3,322.4 746.4,323.2 749.4,319.7 752.5,318.0 755.5,318.0 758.5,318.0 761.6,318.0 764.6,318.9 767.7,321.2 770.7,320.6 773.8,321.5 776.8,318.0 779.8,320.9 782.9,318.0 785.9,319.1 789.0,318.0 792.0,322.5"/>
+
+  <!-- Panel B Right-Margin MaxDD Pills -->
+  <rect x="800" y="339.8" width="110" height="17" rx="2.5" fill="#F5EFE6" stroke="#A27844" stroke-width="0.9"/>
+  <text x="855" y="351.3" text-anchor="middle" fill="#785932" font-size="8.0" font-weight="700">UUP MDD -3.50%</text>
+
+  <rect x="800" y="404.0" width="110" height="17" rx="2.5" fill="#FDF2F0" stroke="#8C3B32" stroke-width="0.9"/>
+  <text x="855" y="415.5" text-anchor="middle" fill="#8C3B32" font-size="8.0" font-weight="700">SPY MDD -11.62%</text>
+
+  <!-- Month X-Axis Labels -->
+  <text x="83.0" y="440" text-anchor="middle" class="ytd-axis">Jan</text>
+  <text x="143.9" y="440" text-anchor="middle" class="ytd-axis">Feb</text>
+  <text x="201.7" y="440" text-anchor="middle" class="ytd-axis">Mar</text>
+  <text x="268.6" y="440" text-anchor="middle" class="ytd-axis">Apr</text>
+  <text x="332.4" y="440" text-anchor="middle" class="ytd-axis">May</text>
+  <text x="393.3" y="440" text-anchor="middle" class="ytd-axis">Jun</text>
+  <text x="457.1" y="440" text-anchor="middle" class="ytd-axis">Jul</text>
+  <text x="524.0" y="440" text-anchor="middle" class="ytd-axis">Aug</text>
+  <text x="587.9" y="440" text-anchor="middle" class="ytd-axis">Sep</text>
+  <text x="651.8" y="440" text-anchor="middle" class="ytd-axis">Oct</text>
+  <text x="718.7" y="440" text-anchor="middle" class="ytd-axis">Nov</text>
+  <text x="779.5" y="440" text-anchor="middle" class="ytd-axis">Dec</text>
+</svg>
+      </div>
+      <figcaption class="macro-caption">
+        <span class="fig-tag">Display 1 &mdash;</span> 2026 YTD cumulative total return (Panel A) and underwater drawdown from running peak (Panel B) for <span class="tk">UUP</span> (+12.25%, 5.83% vol, &minus;3.50% MaxDD) versus <span class="tk">SPY</span> (+6.28%, 16.00% vol, &minus;11.62% MaxDD). The smoothness of the Dollar&rsquo;s ascent explains why volatility-scaled and trend-following macro processes face a strong incentive to accumulate Long USD exposure.
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <h3 class="subhead">Why systematic macro strategies face a strong pull toward Long USD</h3>
+    <p>
+      Different systematic frameworks react differently to this profile—an equal-risk-contribution portfolio explicitly caps single-sleeve risk shares, whereas time-series momentum, carry, and volatility-targeted strategies scale exposure inversely with realized volatility while rewarding persistent drift. When a liquid instrument simultaneously combines one of the <em>lowest realized volatilities</em> in the investment universe with the <em>highest risk-adjusted trend</em> and <em>negative covariance</em> with most other risky assets, those allocation processes accumulate substantial Long USD exposure.
+    </p>
+    <p>
+      Our live December 15 equilibrium portfolio illustrates how large this concentration can become (chart and Table 1 below). Even with a strict single-sleeve capital cap and a substantial liquidity reserve in T-bills (<span class="tk">SHV</span>), <span class="tk">UUP</span> generates nearly half of total portfolio Euler percentage risk contribution<sup class="ref-cite"><a href="#ref-1">[1]</a></sup>—more than double the next-largest risk sleeve (<span class="tk">XLV</span>). Meanwhile, softer non-US central-bank trajectories—underscored by the Bank of England&rsquo;s split December 17 hold after lowering its medium-term UK inflation peak forecast<sup class="ref-cite"><a href="#ref-14">[14]</a></sup>—keep US rate differentials wide entering 2027.
+    </p>
+
+    <div class="mr-legend" style="margin-top:1.8rem;">
+      <span><i class="c-money"></i>Nominal Capital Weight (% AUM, Dec 15)</span>
+      <span><i class="c-risk"></i>Euler Percentage Risk Contribution (%RC, Dec 15)</span>
+    </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">UUP</span></strong> &middot; Index</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:67.3%"></span><em>35.0% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:91.0%"></span><em>47.3% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">SHV</span></strong> &middot; T-Bills</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:63.0%"></span><em>32.7% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:0.8%"></span><em>0.3% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">IEF</span></strong> &middot; Treasuries</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:26.6%"></span><em>13.9% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:22.9%"></span><em>11.9% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">XLV</span></strong> &middot; Healthcare</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:10.8%"></span><em>5.6% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:40.1%"></span><em>20.8% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">TLT</span></strong> &middot; Treasuries</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:10.3%"></span><em>5.4% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:20.2%"></span><em>10.5% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">DBC</span></strong> &middot; Commodities</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:5.0%"></span><em>2.6% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:1.9%"></span><em>1.0% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">VLU</span></strong> &middot; Equities</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:4.6%"></span><em>2.4% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:8.7%"></span><em>4.5% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">XLE</span></strong> &middot; Energy</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:2.4%"></span><em>1.2% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:5.9%"></span><em>3.0% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">GLD</span></strong> &middot; Bullion</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:1.3%"></span><em>0.7% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:0.8%"></span><em>0.3% risk</em></div>
+        </div>
+      </div>
+      <div class="mr-row">
+        <span><strong><span class="tk">MCHI</span></strong> &middot; Equities</span>
+        <div class="mr-bars">
+          <div class="mr-bar"><span class="c-money" style="width:1.0%"></span><em>0.5% capital</em></div>
+          <div class="mr-bar"><span class="c-risk" style="width:0.8%"></span><em>0.3% risk</em></div>
+        </div>
+      </div>
+    <p class="bars-note" style="margin-top:0.8rem;">Euler percentage component risk contributions (<span class="tk">PRC<sub>i</sub> = w<sub>i</sub>(&Sigma;w)<sub>i</sub> / w&prime;&Sigma;w</span>) estimated from daily ETF returns as of December 15, 2026.</p>
+  </div>
+
+  <div class="wrap--wide">
+    <div class="table-container">
+      <table class="macro-table">
+        <thead>
+          <tr>
+            <th>Asset Sleeve (Jan 2 &ndash; Dec 17, 2026)</th>
+            <th class="num">2026 YTD</th>
+            <th class="num">Ann. Vol</th>
+            <th class="num">MaxDD</th>
+            <th class="num">Sharpe*</th>
+            <th class="num">Ret/|MDD|</th>
+            <th class="num">Pos. Mos</th>
+            <th class="num">Corr UUP</th>
+            <th class="num">M3 Wt</th>
+            <th class="num">M3 %RC</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong><span class="tk">SHV</span></strong> &middot; 0–1Y US T-Bills</td>
+            <td class="num pos">+3.42%</td>
+            <td class="num">0.20%</td>
+            <td class="num neg">-0.03%</td>
+            <td class="num"><strong>17.67</strong></td>
+            <td class="num">&mdash;</td>
+            <td class="num">100.0%</td>
+            <td class="num ">-0.14</td>
+            <td class="num">32.74%</td>
+            <td class="num"><strong>0.27%</strong></td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong><span class="tk">UUP</span></strong> &middot; US Dollar Index</td>
+            <td class="num pos">+12.25%</td>
+            <td class="num">5.83%</td>
+            <td class="num neg">-3.50%</td>
+            <td class="num"><strong>2.09</strong></td>
+            <td class="num">3.50</td>
+            <td class="num">66.7%</td>
+            <td class="num ">+1.00</td>
+            <td class="num">35.00%</td>
+            <td class="num"><strong>47.31%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">DBC</span></strong> &middot; Broad Commodities</td>
+            <td class="num pos">+30.55%</td>
+            <td class="num">21.91%</td>
+            <td class="num neg">-16.72%</td>
+            <td class="num"><strong>1.38</strong></td>
+            <td class="num">1.83</td>
+            <td class="num">66.7%</td>
+            <td class="num ">+0.05</td>
+            <td class="num">2.61%</td>
+            <td class="num"><strong>1.01%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">XLE</span></strong> &middot; US Energy</td>
+            <td class="num pos">+33.87%</td>
+            <td class="num">24.26%</td>
+            <td class="num neg">-18.65%</td>
+            <td class="num"><strong>1.37</strong></td>
+            <td class="num">1.82</td>
+            <td class="num">50.0%</td>
+            <td class="num ">+0.09</td>
+            <td class="num">1.25%</td>
+            <td class="num"><strong>3.05%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">VLU</span></strong> &middot; US Value Equities</td>
+            <td class="num pos">+12.97%</td>
+            <td class="num">12.07%</td>
+            <td class="num neg">-8.92%</td>
+            <td class="num"><strong>1.11</strong></td>
+            <td class="num">1.45</td>
+            <td class="num">66.7%</td>
+            <td class="num neg">-0.27</td>
+            <td class="num">2.40%</td>
+            <td class="num"><strong>4.53%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">XLV</span></strong> &middot; US Healthcare</td>
+            <td class="num pos">+16.28%</td>
+            <td class="num">17.59%</td>
+            <td class="num neg">-10.47%</td>
+            <td class="num"><strong>0.98</strong></td>
+            <td class="num">1.56</td>
+            <td class="num">50.0%</td>
+            <td class="num neg">-0.16</td>
+            <td class="num">5.62%</td>
+            <td class="num"><strong>20.84%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">SPY</span></strong> &middot; S&P 500</td>
+            <td class="num pos">+6.28%</td>
+            <td class="num">16.00%</td>
+            <td class="num neg">-11.62%</td>
+            <td class="num"><strong>0.48</strong></td>
+            <td class="num">0.54</td>
+            <td class="num">41.7%</td>
+            <td class="num neg">-0.26</td>
+            <td class="num">0.00%</td>
+            <td class="num"><strong>0.00%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">EEM</span></strong> &middot; Emerging Markets</td>
+            <td class="num pos">+7.19%</td>
+            <td class="num">29.72%</td>
+            <td class="num neg">-24.39%</td>
+            <td class="num"><strong>0.39</strong></td>
+            <td class="num">0.29</td>
+            <td class="num">50.0%</td>
+            <td class="num neg">-0.30</td>
+            <td class="num">0.00%</td>
+            <td class="num"><strong>0.00%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">IEF</span></strong> &middot; 7–10Y US Treasuries</td>
+            <td class="num neg">-1.65%</td>
+            <td class="num">5.40%</td>
+            <td class="num neg">-6.81%</td>
+            <td class="num"><strong>-0.29</strong></td>
+            <td class="num">-0.24</td>
+            <td class="num">41.7%</td>
+            <td class="num neg">-0.35</td>
+            <td class="num">13.85%</td>
+            <td class="num"><strong>11.90%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">TLT</span></strong> &middot; 20+Y US Treasuries</td>
+            <td class="num neg">-3.54%</td>
+            <td class="num">10.17%</td>
+            <td class="num neg">-12.47%</td>
+            <td class="num"><strong>-0.32</strong></td>
+            <td class="num">-0.28</td>
+            <td class="num">50.0%</td>
+            <td class="num neg">-0.24</td>
+            <td class="num">5.35%</td>
+            <td class="num"><strong>10.53%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">GLD</span></strong> &middot; Gold Bullion</td>
+            <td class="num neg">-14.41%</td>
+            <td class="num">30.27%</td>
+            <td class="num neg">-34.89%</td>
+            <td class="num"><strong>-0.38</strong></td>
+            <td class="num">-0.41</td>
+            <td class="num">41.7%</td>
+            <td class="num neg">-0.46</td>
+            <td class="num">0.65%</td>
+            <td class="num"><strong>0.31%</strong></td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">MCHI</span></strong> &middot; China Equities</td>
+            <td class="num neg">-21.45%</td>
+            <td class="num">19.83%</td>
+            <td class="num neg">-27.91%</td>
+            <td class="num"><strong>-1.17</strong></td>
+            <td class="num">-0.77</td>
+            <td class="num">25.0%</td>
+            <td class="num neg">-0.30</td>
+            <td class="num">0.54%</td>
+            <td class="num"><strong>0.27%</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="bars-note" style="margin-top:-1.2rem;margin-bottom:0.4rem;">*Sharpe ratios in Table 1 report annualized mean daily return divided by annualized daily volatility using a zero reference rate (<span class="tk">R<sub>f</sub> = 0</span>), which explains <span class="tk">SHV</span>&rsquo;s elevated reading (17.67). Measured on a conventional excess-return basis relative to <span class="tk">SHV</span> (<span class="tk">&radic;252 &middot; E[r &minus; r<sub>f</sub>] / &sigma;(r &minus; r<sub>f</sub>)</span>), <span class="tk">UUP</span>&rsquo;s 2026 YTD excess Sharpe ratio is <strong>1.48</strong>.</p>
+  </div>
+</section>
+
+<!-- ── Section 2: The Limits of Historical Correlation ── -->
+<section>
+  <div class="wrap">
+    <span class="sec-label">Section 02 &middot; The Limits of Historical Correlation</span>
+    <h2 class="section-title">When negative covariance breeds<br><em>false comfort in the tail.</em></h2>
+    <p>
+      This concentration would be manageable if the cross-asset correlations observed during 2026 remained stationary during a selloff. There are structural reasons to question their stability. As Display 2A shows, daily <span class="tk">UUP</span> returns in 2026 have correlated negatively with nine of the eleven other ETFs in our universe—most strongly against gold, intermediate Treasuries, and emerging markets—while sitting slightly positive only against commodities and energy.
+    </p>
+    <p>
+      Apply a linear conditional projection (<span class="tk">r&#770;<sub>i</sub> = &beta;<sub>i,UUP</sub> &middot; (&minus;8%)</span>) using 2026 daily betas for a one-month Dollar shock, and classical covariance produces a benign answer: because nearly every asset beta to <span class="tk">UUP</span> is negative, the linear baseline (<span class="tk">S0</span>) projects broad gains across equities, Treasuries, and gold that cushion approximately one-third of the direct Dollar loss (Display 2B and Table 2). Yet under 2026&rsquo;s low realized currency volatility, an &minus;8% monthly Dollar shock represents nearly a <strong>five-standard-deviation linear extrapolation</strong>—far outside the calm daily regime in which those betas were estimated.
+    </p>
+
+    <div class="sidecard">
+      <strong>The Data-Scarcity Frontier of Modern Stress Testing:</strong> Historical covariance models—even GARCH, vine-copula, or regime-switching VAR specifications—rely on regimes observed repeatedly in past data. They have <em>limited direct historical evidence</em> to parameterize newly scaled 2025&ndash;2026 financial infrastructure: offshore USD stablecoins, lease-backed data-center securitizations held by US life insurers, euro-denominated hyperscaler debt, or Strait of Hormuz sulfur bottlenecks.
+    </div>
+
+    <p>
+      Contemporary financial institutions already complement statistical models with hypothetical scenarios, expert judgment, and reverse stress testing. Formal ontology learning enriches each of these approaches by making economic interdependencies explicit, traceable, and systematically explorable across research domains. The historical-beta projection used here provides a deliberately transparent benchmark against which to illustrate this contribution.
+    </p>
+
+    <p>
+      Even the recent empirical record confirms that comparable Dollar declines behave very differently depending on their macro cause (Display 2B). During the <em>benign Fed-pivot unwind</em> of late 2022, disinflationary easing allowed US equities, Treasuries, and gold to rally cleanly alongside a softer Dollar. By contrast, during the <em>January&ndash;April 2025 tariff-shock window</em> (January 21&ndash;April 21, 2025), the Dollar, US equities, and energy experienced significant concurrent losses while long-dated Treasuries provided little protection, leaving gold, intermediate Treasuries, and short-term T-bills as the primary buffers. That trade-policy fault line remains active entering 2027 as Washington rebuilds its post-Supreme Court tariff framework ahead of the January 2027 US&ndash;China truce expiry while non-US economies negotiate alternative trade blocs<sup class="ref-cite"><a href="#ref-12">[12]</a></sup>.
+    </p>
+  </div>
+
+  <div class="wrap--wide">
+    <figure class="macro-figure">
+      <div style="background:#FFFFFF;border:0.5px solid #C3B9AC;overflow:hidden;font-family:'Lora',Georgia,serif;color:#14120F;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 18px;background:#F7F4F0;border-bottom:0.5px solid #C3B9AC;">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span style="font-family:'Space Mono',monospace;background:rgba(44,68,94,0.10);color:#2C445E;border:0.5px solid #2C445E;padding:2px 8px;font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Correlation Limits</span>
+            <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#14120F;">Why 2026 Covariance Misprices a Structural Dollar Shock</span>
+          </div>
+          <span style="font-family:'Space Mono',monospace;font-size:10px;color:#8A7F74;">2026 YTD vs. Nov&ndash;Dec 2022 &amp; Jan&ndash;Apr 2025 Precedents</span>
+        </div>
+        <svg viewBox="0 0 920 385" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#FFFFFF;font-family:'Space Mono',monospace;">
+  <style>
+    .d2-axis { font-size: 8.5px; fill: #8A7F74; }
+    .d2-hdr  { font-family: 'Playfair Display', serif; font-size: 12.2px; font-weight: 600; fill: #14120F; }
+    .d2-grid { stroke: rgba(195,185,172,0.42); stroke-width: 0.6; stroke-dasharray: 3,3; }
+    .d2-zero { stroke: #14120F; stroke-width: 1.0; }
+  </style>
+
+  <!-- Panel A: Correlation Mirage -->
+  <text x="20" y="28" class="d2-hdr">Panel A &middot; 2026 Daily Correlation to UUP (All &le; +0.09)</text>
+  <line x1="292.0" y1="54" x2="292.0" y2="348" class="d2-zero"/>
+  <line x1="213.0" y1="54" x2="213.0" y2="348" class="d2-grid"/>
+  <line x1="134.0" y1="54" x2="134.0" y2="348" class="d2-grid"/>
+  <text x="56" y="78.0" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">GLD</text>
+  <rect x="108.7" y="66.0" width="183.3" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="103.7" y="77.5" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.46</text>
+  <text x="56" y="103.5" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">IEF</text>
+  <rect x="154.8" y="91.5" width="137.2" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="149.8" y="103.0" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.35</text>
+  <text x="56" y="129.0" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">MCHI</text>
+  <rect x="173.2" y="117.0" width="118.8" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="168.2" y="128.5" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.30</text>
+  <text x="56" y="154.5" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">EEM</text>
+  <rect x="173.3" y="142.5" width="118.7" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="168.3" y="154.0" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.30</text>
+  <text x="56" y="180.0" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">VLU</text>
+  <rect x="184.0" y="168.0" width="108.0" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="179.0" y="179.5" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.27</text>
+  <text x="56" y="205.5" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">SPY</text>
+  <rect x="187.7" y="193.5" width="104.3" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="182.7" y="205.0" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.26</text>
+  <text x="56" y="231.0" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">TLT</text>
+  <rect x="195.5" y="219.0" width="96.5" height="16" rx="1.5" fill="#2C445E"/>
+  <text x="190.5" y="230.5" text-anchor="end" fill="#2C445E" font-size="8.2" font-weight="700">-0.24</text>
+  <text x="56" y="256.5" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">XLV</text>
+  <rect x="229.1" y="244.5" width="62.9" height="16" rx="1.5" fill="#8A7F74"/>
+  <text x="224.1" y="256.0" text-anchor="end" fill="#8A7F74" font-size="8.2" font-weight="700">-0.16</text>
+  <text x="56" y="282.0" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">SHV</text>
+  <rect x="235.4" y="270.0" width="56.6" height="16" rx="1.5" fill="#8A7F74"/>
+  <text x="230.4" y="281.5" text-anchor="end" fill="#8A7F74" font-size="8.2" font-weight="700">-0.14</text>
+  <text x="56" y="307.5" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">DBC</text>
+  <rect x="292.0" y="295.5" width="19.3" height="16" rx="1.5" fill="#A27844"/>
+  <text x="316.3" y="307.0" text-anchor="start" fill="#A27844" font-size="8.2" font-weight="700">+0.05</text>
+  <text x="56" y="333.0" text-anchor="end" fill="#14120F" font-size="9.0" font-weight="700">XLE</text>
+  <rect x="292.0" y="321.0" width="35.5" height="16" rx="1.5" fill="#A27844"/>
+  <text x="332.5" y="332.5" text-anchor="start" fill="#A27844" font-size="8.2" font-weight="700">+0.09</text>
+  <text x="134.0" y="363" text-anchor="middle" class="d2-axis">-0.40</text>
+  <text x="213.0" y="363" text-anchor="middle" class="d2-axis">-0.20</text>
+  <text x="292.0" y="363" text-anchor="middle" class="d2-axis">0.00</text>
+
+  <!-- Divider -->
+  <line x1="382" y1="20" x2="382" y2="368" stroke="#E5DFD5" stroke-width="1"/>
+
+  <!-- Panel B: Historical Regime Flip -->
+  <text x="410" y="28" class="d2-hdr">Panel B &middot; Naive 2026 Beta vs. Historical USD Shocks</text>
+  <g transform="translate(412,42)">
+    <rect x="0" y="0" width="10" height="10" rx="1" fill="#9C9286"/>
+    <text x="14" y="8.5" fill="#5A544E" font-size="7.8">2026 Stat E[r|UUP=-8%]</text>
+    <rect x="144" y="0" width="10" height="10" rx="1" fill="#2D5A4C"/>
+    <text x="158" y="8.5" fill="#2D5A4C" font-size="7.8">Fed Pivot (Nov 22, -6.4%)</text>
+    <rect x="306" y="0" width="10" height="10" rx="1" fill="#8C3B32"/>
+    <text x="320" y="8.5" fill="#8C3B32" font-size="7.8">US Stress (Jan&ndash;Apr 25, -9.0%)</text>
+  </g>
+  <line x1="440" y1="321.5" x2="898" y2="321.5" class="d2-grid"/>
+  <text x="434" y="324.7" text-anchor="end" class="d2-axis">-15%</text>
+  <line x1="440" y1="294.0" x2="898" y2="294.0" class="d2-grid"/>
+  <text x="434" y="297.2" text-anchor="end" class="d2-axis">-10%</text>
+  <line x1="440" y1="266.5" x2="898" y2="266.5" class="d2-grid"/>
+  <line x1="440" y1="239.0" x2="898" y2="239.0" class="d2-zero"/>
+  <text x="434" y="242.2" text-anchor="end" class="d2-axis">0%</text>
+  <line x1="440" y1="211.5" x2="898" y2="211.5" class="d2-grid"/>
+  <line x1="440" y1="184.0" x2="898" y2="184.0" class="d2-grid"/>
+  <text x="434" y="187.2" text-anchor="end" class="d2-axis">+10%</text>
+  <line x1="440" y1="156.5" x2="898" y2="156.5" class="d2-grid"/>
+  <line x1="440" y1="129.0" x2="898" y2="129.0" class="d2-grid"/>
+  <text x="434" y="132.2" text-anchor="end" class="d2-axis">+20%</text>
+  <line x1="440" y1="101.5" x2="898" y2="101.5" class="d2-grid"/>
+  <line x1="440" y1="74.0" x2="898" y2="74.0" class="d2-grid"/>
+  <text x="434" y="77.2" text-anchor="end" class="d2-axis">+30%</text>
+  <rect x="449.5" y="239.0" width="14.5" height="44.0" rx="1" fill="#9C9286"/>
+  <rect x="465.5" y="239.0" width="14.5" height="35.1" rx="1" fill="#2D5A4C"/>
+  <rect x="481.5" y="239.0" width="14.5" height="49.6" rx="1" fill="#8C3B32"/>
+  <text x="472.7" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">UUP</text>
+  <rect x="514.9" y="207.1" width="14.5" height="31.9" rx="1" fill="#9C9286"/>
+  <rect x="530.9" y="196.6" width="14.5" height="42.4" rx="1" fill="#2D5A4C"/>
+  <rect x="546.9" y="239.0" width="14.5" height="75.6" rx="1" fill="#8C3B32"/>
+  <text x="538.1" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">SPY</text>
+  <rect x="580.3" y="220.2" width="14.5" height="18.8" rx="1" fill="#9C9286"/>
+  <rect x="596.3" y="181.5" width="14.5" height="57.5" rx="1" fill="#2D5A4C"/>
+  <rect x="612.3" y="239.0" width="14.5" height="1.9" rx="1" fill="#8C3B32"/>
+  <text x="603.6" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">TLT</text>
+  <rect x="645.8" y="224.8" width="14.5" height="14.2" rx="1" fill="#9C9286"/>
+  <rect x="661.8" y="214.0" width="14.5" height="25.0" rx="1" fill="#2D5A4C"/>
+  <rect x="677.8" y="223.6" width="14.5" height="15.4" rx="1" fill="#8C3B32"/>
+  <text x="669.0" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">IEF</text>
+  <rect x="711.2" y="133.0" width="14.5" height="106.0" rx="1" fill="#9C9286"/>
+  <rect x="727.2" y="193.4" width="14.5" height="45.6" rx="1" fill="#2D5A4C"/>
+  <rect x="743.2" y="92.7" width="14.5" height="146.3" rx="1" fill="#8C3B32"/>
+  <text x="734.4" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">GLD</text>
+  <rect x="776.6" y="217.9" width="14.5" height="21.1" rx="1" fill="#9C9286"/>
+  <rect x="792.6" y="203.4" width="14.5" height="35.6" rx="1" fill="#2D5A4C"/>
+  <rect x="808.6" y="239.0" width="14.5" height="27.8" rx="1" fill="#8C3B32"/>
+  <text x="799.9" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">XLV</text>
+  <rect x="842.0" y="239.0" width="14.5" height="16.4" rx="1" fill="#9C9286"/>
+  <rect x="858.0" y="239.0" width="14.5" height="16.4" rx="1" fill="#2D5A4C"/>
+  <rect x="874.0" y="239.0" width="14.5" height="81.8" rx="1" fill="#8C3B32"/>
+  <text x="865.3" y="356" text-anchor="middle" fill="#14120F" font-size="9.0" font-weight="700">XLE</text>
+
+  <!-- Regime Flip Callout Badge -->
+  <rect x="546" y="302" width="186" height="32" rx="2.5" fill="#FDF2F0" stroke="#8C3B32" stroke-width="0.9"/>
+  <text x="639" y="315" text-anchor="middle" fill="#8C3B32" font-size="7.5" font-weight="700">Jan&ndash;Apr 2025 Concurrent Stress:</text>
+  <text x="639" y="328" text-anchor="middle" fill="#8C3B32" font-size="7.5">UUP -9.0% · SPY -13.7% · TLT -0.3%</text>
+</svg>
+      </div>
+      <figcaption class="macro-caption">
+        <span class="fig-tag">Display 2 &mdash;</span> Panel A plots 2026 daily return correlations between <span class="tk">UUP</span> and all 11 other macro ETFs (negative vs. 9 of 11). Panel B contrasts the linear 2026 beta projection (<span class="tk">&beta;<sub>i,UUP</sub> &middot; (&minus;8%)</span>) against the Nov 4&ndash;Dec 5, 2022 benign Fed-pivot USD drop (<span class="tk">UUP</span> &minus;6.4%) and the Jan 21&ndash;Apr 21, 2025 US tariff-shock stress window (<span class="tk">UUP</span> &minus;9.0%, <span class="tk">SPY</span> &minus;13.7%, <span class="tk">TLT</span> &minus;0.3%).
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ── Section 3: Ontology-Grounded USD Shock Anatomy ── -->
+<section>
+  <div class="wrap">
+    <span class="sec-label">Section 03 &middot; Ontology-Driven Structural Scenarios</span>
+    <h2 class="section-title">Three causal traversals behind<br><em>a structural Dollar shock.</em></h2>
+    <p>
+      Our <strong>Merlin Intelligence Global Macro ontology</strong>, generated using our open-source <em>OLAF</em> framework across 26 institutional publications ingested this month (from the BIS, IMF, ECB, OECD, Future Fund, IEA, S&amp;P Global, JPMorganChase Center for Geopolitics, ING, Goldman Sachs, Morgan Stanley, and Capital Economics), formalizes economic concepts, institutional relationships, and transmission mechanisms within an OWL 2 representation. Automated description-logic reasoning through Pellet supports consistency checking and deductive inference. To maintain strict scientific discipline, we separate three complementary operations: <strong>(1) formal ontology learning and logical inference</strong> (formalizing knowledge and verifying logical consistency), <strong>(2) economic inference</strong> (identifying plausible cross-domain transmission mechanisms across research silos), and <strong>(3) financial calibration</strong> (translating those mechanisms into numerical cross-asset stress scenarios).
+    </p>
+
+    <h3 class="subhead">Traversal I: Circular AI wrong-way risk, funding-currency (EUR) carry unwind, and optional ex-post FX escalation</h3>
+    <p>
+      Circular AI financing structures—linking vendor equity, project debt, and mutually dependent compute revenue commitments—have embedded acute wrong-way credit-equity reflexivity inside US growth leadership<sup class="ref-cite"><a href="#ref-2">[2]</a></sup>. Whenever AI revenue disappoints, collateral values and counterparty solvency deteriorate simultaneously, pushing credit spreads wider well before equity indices adjust. Two live December 2026 credit fractures illustrated this vulnerability: major Wall Street banks pushed back against expanding OpenAI&rsquo;s revolving credit facility amid widening hyperscaler credit spreads<sup class="ref-cite"><a href="#ref-3">[3]</a></sup>, while Nscale suspended construction of its Monarch Compute Campus just days after receiving its West Virginia permit, triggering sharp downward revisions to neocloud capital-expenditure forecasts<sup class="ref-cite"><a href="#ref-4">[4]</a></sup> (key figures summarized in Display 3 and References).
+    </p>
+    <p>
+      Here, we distinguish documented institutional facts from the forward-looking economic hypothesis that links them into Scenario <span class="tk">S1</span>. The documented facts are the December signs of AI credit deterioration above, substantial European balance-sheet exposure to US AI equities and euro-denominated hyperscaler bonds<sup class="ref-cite"><a href="#ref-5">[5]</a></sup>, and BIS evidence on institutional FX hedging—which documents both a multi-year expansion in global outright FX forward turnover and how non-US investors&rsquo; <em>ex-post</em> Dollar forward selling amplified Dollar weakness during April&ndash;May 2025<sup class="ref-cite"><a href="#ref-6">[6]</a></sup>. Our scenario hypothesis links these in a <strong>two-stage sequence</strong>: <strong>first</strong>, an AI-led US growth scare compresses Federal Reserve rate differentials and triggers G10 carry-trade deleveraging—while DXY&rsquo;s heavy euro weight reflects index sensitivity rather than investor borrowing geography, short-covering in low-yielding G10 funding legs lifts EUR and JPY first; <strong>second</strong>, once euro appreciation compounds local-currency losses on unhedged European US-asset holdings, <em>ex-post</em> FX forward Dollar selling can activate as an optional second-order accelerant—consistent with the IMF&rsquo;s October 2026 World Economic Outlook Scenario C<sup class="ref-cite"><a href="#ref-7">[7]</a></sup>.
+    </p>
+
+    <h3 class="subhead">Traversal II: Shadow plumbing—stablecoin flow reflexivity &amp; life-insurer ABS illiquidity</h3>
+    <p>
+      Why can&rsquo;t long-dated US Treasuries (<span class="tk">TLT</span>) be relied upon to rally smoothly as an automatic cushion during such a shock? Two newly scaled balance-sheet channels documented in December 2026 BIS bulletins directly constrain sovereign bond liquidity (quantified in Display 3). First, BIS Bulletin No. 141 shows that the predominantly offshore global USD stablecoin market acts as marginal foreign safe-asset demand, temporarily compressing T-bill yields and supporting the Dollar during rapid inflows—though the BIS notes that exchange-rate effects are less precisely estimated than yield effects<sup class="ref-cite"><a href="#ref-8">[8]</a></sup>. In a stress episode, redemptions do not mechanically weaken the Dollar: holders may redeem into USD bank deposits, or stablecoin demand may rise during an offshore Dollar shortage (as in <span class="tk">C1</span> below). Only redemptions converted out of USD into non-US currencies create direct FX selling pressure, while rapid T-bill reserve liquidation can temporarily strain front-end liquidity.
+    </p>
+    <p>
+      Second, BIS Bulletin No. 143 highlights the rapid growth of long-dated, lease-backed US data-center securitizations, roughly a third of whose identified tranches sit on US life-insurer balance sheets—encouraged by stark standalone capital arbitrage on senior A-rated tranches between US NAIC rules and European Solvency II, compounded by Bermuda reinsurance cessions<sup class="ref-cite"><a href="#ref-9">[9]</a></sup>. Layered onto OECD and ECB warnings that pensions and insurers hold far larger illiquid private-asset shares alongside heavy public bond holdings—against persistent fiscal deficits, US fiscal-military constraints<sup class="ref-cite"><a href="#ref-12">[12]</a></sup>, and AI corporate issuance—credit stress can force institutions to liquidate public bonds first. Negative post-2021 US Treasury convenience yields and compressed long-dated swap spreads already signal early strain<sup class="ref-cite"><a href="#ref-13">[13]</a></sup>—explaining why <span class="tk">TLT</span>&rsquo;s safe-haven bid may remain capped.
+    </p>
+
+    <h3 class="subhead">Traversal III: A flagship cross-domain ontology discovery—Hormuz, sulfuric acid, and the inflation regime</h3>
+    <p>
+      The clearest illustration of how formal ontology learning uncovers <strong>relevant-but-not-obvious interdependencies</strong> comes from connecting two institutional silos that rarely share a single risk model: <strong>IEA physical-commodity research</strong> and <strong>Australia&rsquo;s Future Fund portfolio-resilience research</strong>. The March 2026 Strait of Hormuz disruption—stranding major shares of seaborne energy and half of global seaborne sulfur trade—precipitated China&rsquo;s May 2026 halt on sulfuric acid exports<sup class="ref-cite"><a href="#ref-10">[10]</a></sup>. On December 17, Reuters reported Iranian Revolutionary Guard statements that two commercial tankers struck naval mines east of Hormuz, lifting crude prices amid stalled US&ndash;Iran diplomacy and regional drone alerts<sup class="ref-cite"><a href="#ref-14">[14]</a></sup>. IEA analysis shows how this acid bottleneck squeezes acid-intensive leaching routes across copper, nickel, cobalt, lithium, rare earths, and fertilizers, feeding persistent cost-push inflation. Traversing the ontology links that physical chokepoint directly to the Future Fund&rsquo;s empirical regime observation that sustained inflation in the <strong>5&ndash;6% region</strong> tends to flip equity-bond correlations positive—impairing nominal 60/40 diversification<sup class="ref-cite"><a href="#ref-11">[11]</a></sup> and leaving gold, commodities, and energy as the primary offsets. Notably, while an energy shock can normally support the Dollar via US energy-exporter terms of trade, Scenario <span class="tk">S2</span> models a stagflationary credibility shock in which persistent fiscal deficits, rising sovereign term premia, and constrained monetary credibility dominate the terms-of-trade channel—driving the Dollar, equities, and Treasuries down together.
+    </p>
+
+    <h3 class="subhead">Provenance &amp; epistemic discipline: from documented facts to stress calibration</h3>
+    <p>
+      The table below makes the three-layer boundary explicit for our flagship cross-domain Traversal III chain—distinguishing what is formally documented inside the <em>OLAF</em> ontology from economic transmission hypotheses and analyst-calibrated financial stress vectors:
+    </p>
+  </div>
+
+  <div class="wrap--wide">
+    <div class="table-container" style="margin-top:0.8rem;">
+      <table class="macro-table">
+        <thead>
+          <tr>
+            <th>Inference Step (Cross-Domain Traversal III)</th>
+            <th>Primary Evidence Source</th>
+            <th>Epistemic Status &amp; Qualification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Hormuz disruption &rarr; seaborne sulfur shock</strong></td>
+            <td>IEA Middle East Energy Markets [10]</td>
+            <td>Documented physical trade dependency (~50% of global seaborne sulfur transit).</td>
+          </tr>
+          <tr>
+            <td><strong>Sulfur shortage &rarr; China acid export halt</strong></td>
+            <td>IEA / Commodity Insights [10]</td>
+            <td>Observed May 2026 policy action removing ~34% of global sulfuric acid exports.</td>
+          </tr>
+          <tr>
+            <td><strong>Acid bottleneck &rarr; mineral processing costs</strong></td>
+            <td>IEA Critical Minerals Outlook [10]</td>
+            <td>Technology-dependent cost channel (acute in acid-leach Cu, Ni, Co, Li, REE &amp; fertilizer routes).</td>
+          </tr>
+          <tr>
+            <td><strong>Industrial input shock &rarr; cost-push inflation</strong></td>
+            <td>Cross-domain economic inference [10, 11]</td>
+            <td>Macroeconomic transmission hypothesis contingent on supply-disruption duration.</td>
+          </tr>
+          <tr>
+            <td><strong>Inflation in 5&ndash;6% region &rarr; equity-bond correlation breakdown</strong></td>
+            <td>Future Fund Position Paper [11]</td>
+            <td>Regime-dependent empirical observation (non-deterministic; gold hedges against breakdown).</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>Term-premium repricing &rarr; TLT &minus;9% / IEF &minus;3.5%</strong></td>
+            <td>Merlin Intelligence Scenario S2</td>
+            <td>Analyst-calibrated financial stress vector anchored to the ontology causal chain.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="wrap--wide">
+    <figure class="macro-figure">
+      <div style="background:#FFFFFF;border:0.5px solid #C3B9AC;overflow:hidden;font-family:'Lora',Georgia,serif;color:#14120F;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 18px;background:#F7F4F0;border-bottom:0.5px solid #C3B9AC;">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span style="font-family:'Space Mono',monospace;background:rgba(162,120,68,0.12);color:#A27844;border:0.5px solid #A27844;padding:2px 8px;font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Ontology Causal Map</span>
+            <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#14120F;">Three Emergent Structural Traversals Behind a 2027 Dollar Shock</span>
+          </div>
+          <span style="font-family:'Space Mono',monospace;font-size:10px;color:#8A7F74;">Merlin Intelligence Global Macro ontology &middot; Dec 2026</span>
+        </div>
+        <svg viewBox="0 0 1160 650" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#FFFFFF;font-family:'Space Mono',monospace;">
+  <defs>
+    <marker id="arr-crim" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#8C3B32"/></marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#A27844"/></marker>
+    <marker id="arr-for"  viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2D5A4C"/></marker>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2C445E"/></marker>
+  </defs>
+
+  <!-- LANE 1: AI Wrong-Way Risk -> Funding FX (EUR) Unwind -> Optional Ex-Post FX Escalation (S1) -->
+  <rect x="18" y="14" width="1124" height="192" rx="5" fill="rgba(140,59,50,0.035)" stroke="#E3C7C3" stroke-width="1"/>
+  <text x="34" y="33" fill="#8C3B32" font-size="9.5" font-weight="700" letter-spacing="0.06em">TRAVERSAL I &middot; AI WRONG-WAY RISK &rarr; FUNDING-CURRENCY (EUR) CARRY UNWIND &rarr; OPTIONAL EX-POST FX ESCALATION (SCENARIO S1)</text>
+
+  <g transform="translate(34,50)">
+    <rect width="184" height="46" rx="3" fill="#FAF8F5" stroke="#8C3B32" stroke-width="1.3"/>
+    <text x="92" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">Circular AI Financing</text>
+    <text x="92" y="35" text-anchor="middle" fill="#8C3B32" font-size="7.5">14 loops &middot; $950B equity &amp; debt</text>
+  </g>
+  <g transform="translate(274,50)">
+    <rect width="188" height="46" rx="3" fill="#FAF8F5" stroke="#8C3B32" stroke-width="1.3"/>
+    <text x="94" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">AI Wrong-Way Risk</text>
+    <text x="94" y="35" text-anchor="middle" fill="#8C3B32" font-size="7.5">Collateral &amp; revenue co-impair</text>
+  </g>
+  <g transform="translate(518,50)">
+    <rect width="186" height="46" rx="3" fill="#8C3B32" stroke="#14120F" stroke-width="1.5"/>
+    <text x="93" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">Equity-Credit Split</text>
+    <text x="93" y="35" text-anchor="middle" fill="#FDFBF9" font-size="7.5">AI CDS widens ahead of stocks</text>
+  </g>
+  <g transform="translate(758,50)">
+    <rect width="176" height="46" rx="3" fill="#FAF8F5" stroke="#2C445E" stroke-width="1.3"/>
+    <text x="88" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.5" font-weight="600">Funding FX Unwind</text>
+    <text x="88" y="35" text-anchor="middle" fill="#2C445E" font-size="7.3">EUR (57.6% DXY) &amp; JPY rally first</text>
+  </g>
+  <g transform="translate(974,50)">
+    <rect width="150" height="46" rx="3" fill="#8C3B32" stroke="#14120F" stroke-width="1.5"/>
+    <text x="75" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Playfair Display',serif" font-size="11" font-weight="600">USD &amp; SPY Fall</text>
+    <text x="75" y="35" text-anchor="middle" fill="#FDFBF9" font-size="7.6">UUP -8% &middot; SPY -18%</text>
+  </g>
+
+  <line x1="218" y1="73" x2="272" y2="73" stroke="#8C3B32" stroke-width="1.5" marker-end="url(#arr-crim)"/>
+  <text x="245" y="66" text-anchor="middle" fill="#8C3B32" font-size="7.3" font-weight="700">drives</text>
+  <line x1="462" y1="73" x2="516" y2="73" stroke="#8C3B32" stroke-width="1.5" marker-end="url(#arr-crim)"/>
+  <text x="489" y="66" text-anchor="middle" fill="#8C3B32" font-size="7.3" font-weight="700">drives</text>
+  <line x1="704" y1="73" x2="756" y2="73" stroke="#2C445E" stroke-width="1.5" marker-end="url(#arr-navy)"/>
+  <text x="730" y="66" text-anchor="middle" fill="#2C445E" font-size="7.1" font-weight="700">triggers</text>
+  <line x1="934" y1="73" x2="972" y2="73" stroke="#8C3B32" stroke-width="1.5" marker-end="url(#arr-crim)"/>
+  <text x="953" y="66" text-anchor="middle" fill="#8C3B32" font-size="7.0" font-weight="700">hits</text>
+
+  <!-- Lane 1 Bottom Evidence & Optional Escalation Nodes -->
+  <g transform="translate(34,132)">
+    <rect width="268" height="46" rx="3" fill="#FFFFFF" stroke="#8C3B32" stroke-width="1.1"/>
+    <text x="134" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.3" font-weight="600">Dec 2026 Signs of Credit Stress</text>
+    <text x="134" y="34" text-anchor="middle" fill="#8C3B32" font-size="7.2">OpenAI revolver pushback &middot; Monarch campus pause</text>
+  </g>
+  <g transform="translate(350,132)">
+    <rect width="276" height="46" rx="3" fill="#FFFFFF" stroke="#2C445E" stroke-width="1.1"/>
+    <text x="138" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.3" font-weight="600">EUR Hyperscaler Debt ($60B)</text>
+    <text x="138" y="34" text-anchor="middle" fill="#2C445E" font-size="7.2">Unhedged EU exposure &rarr; &euro;1.4T drawdown risk</text>
+  </g>
+  <g transform="translate(674,132)">
+    <rect width="450" height="46" rx="3" fill="#EEF2F6" stroke="#2C445E" stroke-width="1.2" stroke-dasharray="4,2"/>
+    <text x="225" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.2" font-weight="600">Optional Escalation: Ex-Post FX Hedging (Apr 2025 Precedent)</text>
+    <text x="225" y="34" text-anchor="middle" fill="#2C445E" font-size="7.0">After EUR rises, FIs hedge USD ex post (BIS 105 &middot; 2025 fwds $1.85T/d, +60% vs 2022) &middot; IMF -6%</text>
+  </g>
+  <path d="M 168 132 L 168 112 L 368 112 L 368 98" fill="none" stroke="#8C3B32" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr-crim)"/>
+  <line x1="626" y1="155" x2="672" y2="155" stroke="#2C445E" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr-navy)"/>
+  <line x1="846" y1="96" x2="846" y2="130" stroke="#2C445E" stroke-width="1.25" stroke-dasharray="3,2" marker-end="url(#arr-navy)"/>
+  <text x="853" y="117" text-anchor="start" fill="#2C445E" font-size="7.0" font-weight="700">if EUR rises</text>
+  <line x1="1049" y1="132" x2="1049" y2="98" stroke="#8C3B32" stroke-width="1.25" stroke-dasharray="3,2" marker-end="url(#arr-crim)"/>
+  <text x="1042" y="117" text-anchor="end" fill="#8C3B32" font-size="7.0" font-weight="700">optional escalation</text>
+
+  <!-- LANE 2: Shadow Balance-Sheet Plumbing — Reverse Stablecoin Run & Life-Insurer ABS Illiquidity -->
+  <rect x="18" y="222" width="1124" height="192" rx="5" fill="rgba(162,120,68,0.045)" stroke="#DFD4C3" stroke-width="1"/>
+  <text x="34" y="241" fill="#785932" font-size="9.5" font-weight="700" letter-spacing="0.06em">TRAVERSAL II &middot; SHADOW BALANCE-SHEET PLUMBING: REVERSE STABLECOIN RUN &amp; INSURER ABS ILLIQUIDITY &rarr; DURATION HEDGE FAILURE</text>
+
+  <g transform="translate(34,258)">
+    <rect width="194" height="46" rx="3" fill="#F5EFE6" stroke="#A27844" stroke-width="1.3"/>
+    <text x="97" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">USD Stablecoins ($300B)</text>
+    <text x="97" y="35" text-anchor="middle" fill="#785932" font-size="7.3">~$200&ndash;225B offshore (BIS 141)</text>
+  </g>
+  <g transform="translate(284,258)">
+    <rect width="196" height="46" rx="3" fill="#F5EFE6" stroke="#A27844" stroke-width="1.3"/>
+    <text x="98" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">Conditional Run Risk</text>
+    <text x="98" y="35" text-anchor="middle" fill="#785932" font-size="7.3">FX sales if converted out of USD</text>
+  </g>
+  <g transform="translate(534,258)">
+    <rect width="184" height="46" rx="3" fill="#A27844" stroke="#14120F" stroke-width="1.5"/>
+    <text x="92" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">T-Bill &amp; USD Liquidation</text>
+    <text x="92" y="35" text-anchor="middle" fill="#FDFBF9" font-size="7.5">Forced US Treasury &amp; FX sales</text>
+  </g>
+  <g transform="translate(768,258)">
+    <rect width="166" height="46" rx="3" fill="#F5EFE6" stroke="#A27844" stroke-width="1.3"/>
+    <text x="83" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.5" font-weight="600">Term Premium Spike</text>
+    <text x="83" y="35" text-anchor="middle" fill="#785932" font-size="7.4">Fiscal &amp; AI bond supply clash</text>
+  </g>
+  <g transform="translate(974,258)">
+    <rect width="150" height="46" rx="3" fill="#A27844" stroke="#14120F" stroke-width="1.5"/>
+    <text x="75" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">Long Bond Selloff</text>
+    <text x="75" y="35" text-anchor="middle" fill="#FDFBF9" font-size="7.6">TLT -2.5% to -9.0%</text>
+  </g>
+
+  <line x1="228" y1="281" x2="282" y2="281" stroke="#A27844" stroke-width="1.5" marker-end="url(#arr-gold)"/>
+  <text x="255" y="274" text-anchor="middle" fill="#785932" font-size="7.3" font-weight="700">drives</text>
+  <line x1="480" y1="281" x2="532" y2="281" stroke="#A27844" stroke-width="1.5" marker-end="url(#arr-gold)"/>
+  <text x="506" y="274" text-anchor="middle" fill="#785932" font-size="7.3" font-weight="700">triggers</text>
+  <line x1="718" y1="281" x2="766" y2="281" stroke="#A27844" stroke-width="1.5" marker-end="url(#arr-gold)"/>
+  <text x="742" y="274" text-anchor="middle" fill="#785932" font-size="7.1" font-weight="700">strains</text>
+  <line x1="934" y1="281" x2="972" y2="281" stroke="#A27844" stroke-width="1.5" marker-end="url(#arr-gold)"/>
+  <text x="953" y="274" text-anchor="middle" fill="#785932" font-size="7.0" font-weight="700">causes</text>
+
+  <!-- Lane 2 Bottom Insurer ABS Chain -->
+  <g transform="translate(34,340)">
+    <rect width="276" height="46" rx="3" fill="#FFFFFF" stroke="#A27844" stroke-width="1.1"/>
+    <text x="138" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.2" font-weight="600">NAIC vs. Solvency II Arbitrage</text>
+    <text x="138" y="34" text-anchor="middle" fill="#785932" font-size="7.0">Senior A-rated ABS: $0.80 US vs. $75 EU / $100</text>
+  </g>
+  <g transform="translate(358,340)">
+    <rect width="292" height="46" rx="3" fill="#FFFFFF" stroke="#A27844" stroke-width="1.1"/>
+    <text x="146" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.2" font-weight="600">Data-Center ABS/CMBS ($62B &middot; BIS 143)</text>
+    <text x="146" y="34" text-anchor="middle" fill="#785932" font-size="7.0">US life insurers: $15B of $51B ID&rsquo;d (~30%)</text>
+  </g>
+  <g transform="translate(698,340)">
+    <rect width="426" height="46" rx="3" fill="#FAF8F5" stroke="#8C3B32" stroke-width="1.2"/>
+    <text x="213" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.2" font-weight="600">Pension/Insurer Illiquidity Forced Liquid-Bond Sales</text>
+    <text x="213" y="34" text-anchor="middle" fill="#8C3B32" font-size="7.2">Illiquid private overhang forces public Treasury &amp; IG sales</text>
+  </g>
+  <line x1="310" y1="363" x2="356" y2="363" stroke="#A27844" stroke-width="1.3" marker-end="url(#arr-gold)"/>
+  <line x1="650" y1="363" x2="696" y2="363" stroke="#A27844" stroke-width="1.3" marker-end="url(#arr-gold)"/>
+  <line x1="1049" y1="340" x2="1049" y2="306" stroke="#8C3B32" stroke-width="1.35" marker-end="url(#arr-crim)"/>
+
+  <!-- LANE 3: Stagflationary Supply-Chain Chokepoint -> >5-6% Correlation Flip (S2) -->
+  <rect x="18" y="430" width="1124" height="202" rx="5" fill="rgba(45,90,76,0.045)" stroke="#C8DBD3" stroke-width="1"/>
+  <text x="34" y="449" fill="#2D5A4C" font-size="9.5" font-weight="700" letter-spacing="0.06em">TRAVERSAL III &middot; HORMUZ &amp; SULFURIC-ACID BOTTLENECK &rarr; ELEVATED INFLATION &amp; CORRELATION BREAKDOWN RISK (S2)</text>
+
+  <g transform="translate(34,466)">
+    <rect width="194" height="46" rx="3" fill="#EBF3F0" stroke="#2D5A4C" stroke-width="1.3"/>
+    <text x="97" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.6" font-weight="600">Hormuz Chokepoint 2026</text>
+    <text x="97" y="35" text-anchor="middle" fill="#2D5A4C" font-size="7.4">20% oil/LNG &middot; 50% sulfur</text>
+  </g>
+  <g transform="translate(282,466)">
+    <rect width="196" height="46" rx="3" fill="#EBF3F0" stroke="#2D5A4C" stroke-width="1.3"/>
+    <text x="98" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.5" font-weight="600">Sulfuric Acid Bottleneck</text>
+    <text x="98" y="35" text-anchor="middle" fill="#2D5A4C" font-size="7.2">Key cost in acid-leach refining</text>
+  </g>
+  <g transform="translate(530,466)">
+    <rect width="176" height="46" rx="3" fill="#EBF3F0" stroke="#2D5A4C" stroke-width="1.3"/>
+    <text x="88" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.6" font-weight="600">Cost-Push Inflation</text>
+    <text x="88" y="35" text-anchor="middle" fill="#2D5A4C" font-size="7.5">Crosses 5&ndash;6% regime threshold</text>
+  </g>
+  <g transform="translate(756,466)">
+    <rect width="178" height="46" rx="3" fill="#2D5A4C" stroke="#14120F" stroke-width="1.5"/>
+    <text x="89" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Playfair Display',serif" font-size="10.5" font-weight="600">Correlation Flip</text>
+    <text x="89" y="35" text-anchor="middle" fill="#EBF3F0" font-size="7.2">Stocks &amp; bonds fall together</text>
+  </g>
+  <g transform="translate(974,466)">
+    <rect width="150" height="46" rx="3" fill="#2D5A4C" stroke="#14120F" stroke-width="1.5"/>
+    <text x="75" y="19" text-anchor="middle" fill="#FFFFFF" font-family="'Playfair Display',serif" font-size="10.8" font-weight="600">60/40 Breaks</text>
+    <text x="75" y="35" text-anchor="middle" fill="#EBF3F0" font-size="7.5">60/40 drops -9.8%</text>
+  </g>
+
+  <line x1="228" y1="489" x2="280" y2="489" stroke="#2D5A4C" stroke-width="1.5" marker-end="url(#arr-for)"/>
+  <text x="254" y="482" text-anchor="middle" fill="#2D5A4C" font-size="7.2" font-weight="700">leads to</text>
+  <line x1="478" y1="489" x2="528" y2="489" stroke="#2D5A4C" stroke-width="1.5" marker-end="url(#arr-for)"/>
+  <text x="503" y="482" text-anchor="middle" fill="#2D5A4C" font-size="7.3" font-weight="700">drives</text>
+  <line x1="706" y1="489" x2="754" y2="489" stroke="#2D5A4C" stroke-width="1.5" marker-end="url(#arr-for)"/>
+  <text x="730" y="482" text-anchor="middle" fill="#2D5A4C" font-size="7.3" font-weight="700">triggers</text>
+  <line x1="934" y1="489" x2="972" y2="489" stroke="#2D5A4C" stroke-width="1.5" marker-end="url(#arr-for)"/>
+  <text x="953" y="482" text-anchor="middle" fill="#2D5A4C" font-size="6.9" font-weight="700">breaks</text>
+
+  <!-- Lane 3 Bottom Hedge Row -->
+  <g transform="translate(34,552)">
+    <rect width="330" height="54" rx="3" fill="#FFFFFF" stroke="#2D5A4C" stroke-width="1.2"/>
+    <text x="165" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.4" font-weight="600">China May 2026 Acid Halt (34% Exports)</text>
+    <text x="165" y="34" text-anchor="middle" fill="#2D5A4C" font-size="7.1">Tightens acid-leached Cu, Ni, Co, Li, REE &amp; fertilizers</text>
+    <text x="165" y="46" text-anchor="middle" fill="#8A7F74" font-size="7.0">Compounds 50% Hormuz seaborne sulfur disruption</text>
+  </g>
+  <g transform="translate(402,552)">
+    <rect width="324" height="54" rx="3" fill="#EBF3F0" stroke="#2D5A4C" stroke-width="1.3"/>
+    <text x="162" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.4" font-weight="600">Real-Asset &amp; Monetary Hedges</text>
+    <text x="162" y="34" text-anchor="middle" fill="#2D5A4C" font-size="7.2">Gold (+18%) &middot; Energy (+15%) &middot; Commodities (+14%)</text>
+    <text x="162" y="46" text-anchor="middle" fill="#2D5A4C" font-size="7.0">Sole clean hedges when nominal bonds fail</text>
+  </g>
+  <g transform="translate(764,552)">
+    <rect width="360" height="54" rx="3" fill="#FAF8F5" stroke="#A27844" stroke-width="1.4"/>
+    <text x="180" y="19" text-anchor="middle" fill="#14120F" font-family="'Playfair Display',serif" font-size="10.5" font-weight="600">Live M3 Portfolio Structural Diagnostic (Dec 15)</text>
+    <text x="180" y="34" text-anchor="middle" fill="#785932" font-size="7.3" font-weight="700">M3: -3.41% (S2) &middot; -3.38% (S1) vs. 60/40 -9.8% / -10.2%</text>
+    <text x="180" y="46" text-anchor="middle" fill="#8A7F74" font-size="7.1">Sleeve attribution isolates vulnerable duration &amp; equity offsets</text>
+  </g>
+  <line x1="364" y1="552" x2="364" y2="514" stroke="#2D5A4C" stroke-width="1.2" marker-end="url(#arr-for)"/>
+  <path d="M 564 552 L 564 532 L 845 532 L 845 514" fill="none" stroke="#2D5A4C" stroke-width="1.25" stroke-dasharray="4,2" marker-end="url(#arr-for)"/>
+  <text x="705" y="527" text-anchor="middle" fill="#2D5A4C" font-size="7.1" font-weight="700">hedges against</text>
+</svg>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;padding:14px 18px;background:#F7F4F0;border-top:0.5px solid #C3B9AC;font-size:12px;line-height:1.5;">
+          <div style="background:#FFFFFF;padding:10px 12px;border:0.5px solid #E2DCD3;border-left:3px solid #8C3B32;">
+            <div style="font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;color:#8C3B32;margin-bottom:4px;">Scenario S1 &middot; AI-Bust, EUR Unwind &amp; Optional FX Escalation</div>
+            <div style="color:#1E1A16;">Traversals I + II: AI capex pauses and signs of credit deterioration weigh on US equities and trigger G10 carry liquidation—lifting EUR first, with optional European ex-post USD forward selling amplifying Dollar weakness. Intermediate Treasuries hold up, insurer ABS illiquidity weighs on long bonds, healthcare cushions equity beta, and gold absorbs monetary flight (exact vectors in Table 3).</div>
+          </div>
+          <div style="background:#FFFFFF;padding:10px 12px;border:0.5px solid #E2DCD3;border-left:3px solid #A27844;">
+            <div style="font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;color:#785932;margin-bottom:4px;">Scenario S2 &middot; Hormuz / Sulfuric-Acid Stagflation</div>
+            <div style="color:#1E1A16;">Traversals II + III: Renewed Hormuz and acid bottlenecks lift commodities and energy, pushing inflation into the correlation-flip region. Sovereign term premia reprice sharply alongside falling equities as fiscal-credibility concerns outweigh energy terms of trade; gold leads hedges.</div>
+          </div>
+          <div style="background:#FFFFFF;padding:10px 12px;border:0.5px solid #E2DCD3;border-left:3px solid #2D5A4C;">
+            <div style="font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;color:#2D5A4C;margin-bottom:4px;">Scenario S3 &middot; Compound Tail Liquidity Unwind</div>
+            <div style="color:#1E1A16;">Compound tail scenario requiring simultaneous activation of multiple liquidity channels: forced systematic Dollar deleveraging meets conditional stablecoin outflows converted out of USD and insurer forced bond sales. Risky sleeves sell off together, leaving gold and T-bills as the only capital buffers.</div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="macro-caption">
+        <span class="fig-tag">Display 3 &mdash;</span> Three converging causal traversals identified through the December 18, 2026 Merlin Intelligence Global Macro ontology, informing the construction of three internally consistent Dollar-shock scenarios (<span class="tk">S1</span>, <span class="tk">S2</span>, <span class="tk">S3</span>). Sources: primary institutional research ([2]&ndash;[14]).
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ── Section 4: Consistent Portfolio Stress Test & Risk Governance ── -->
+<section>
+  <div class="wrap">
+    <span class="sec-label">Section 04 &middot; Portfolio Stress Test &amp; Governance</span>
+    <h2 class="section-title">The same Dollar shock,<br><em>fundamentally different portfolio outcomes.</em></h2>
+    <p>
+      Applying our six internally consistent 12-ETF scenario vectors—benchmarking the 1-month linear 2026 historical-beta baseline (<span class="tk">S0</span>, Statistical) against three adverse Dollar-shock regimes (<span class="tk">S1&ndash;S3</span>, Dollar Shocks) plus two boundary regimes, a <strong>credit dislocation with an offshore USD funding squeeze (<span class="tk">C1</span>, Credit)</strong> and a <strong>benign Hormuz de-escalation (<span class="tk">P1</span>, Peace/Positive)</strong>—provides a structured assessment of our live December 15 M3 portfolio against a 60/40 benchmark (<span class="tk">SPY</span>/<span class="tk">IEF</span>) and the S&amp;P 500 (Table 2, Display 4, and Table 3). Scenario stress tests measure <em>structural sensitivity</em> rather than probabilistic likelihood, with <span class="tk">S1</span>, <span class="tk">S2</span>, <span class="tk">C1</span>, and <span class="tk">P1</span> representing 1&ndash;3 month macro adjustments and <span class="tk">S0</span> and <span class="tk">S3</span> sharper 1-month shocks.
+    </p>
+    <p>
+      <strong>First, holding the initiating Dollar shock constant reveals the article&rsquo;s central quantitative finding.</strong> Across <span class="tk">S0</span>, <span class="tk">S1</span>, and <span class="tk">S2</span>, the prescribed Dollar decline and its direct contribution to M3 are identical; the entire additional simulated loss—expanding total M3 loss by roughly <strong>85%</strong>—arises from the remaining portfolio flipping from a historical diversification offset into a net drag (Table 2, Constant-Shock Decomposition below, and Display 4B). The divergence is even more striking for the traditional 60/40 portfolio, which holds <em>no direct Dollar position</em> yet swings by nearly fifteen percentage points under the exact same prescribed currency decline. Identifying the economic transmission mechanisms that govern the joint behavior of exposures matters even when an institution has zero direct exposure to the initiating factor.
+    </p>
+    <p>
+      <strong>Second, sleeve-level attribution shows where diversification assumptions are most vulnerable to structural change.</strong> While M3&rsquo;s single-sleeve capital cap and short-term Treasury reserve contain simulated losses across severe structural shocks to roughly a third of a 60/40 portfolio and a fifth of US equities (Table 2), sleeve attribution (Display 4B) isolates which historical offsets—particularly nominal duration and defensive equities—are most exposed to regime breaks. Such diagnostics allow investment and risk committees to identify where further investigation is warranted. At this stage, we use the ontology strictly to construct a structurally consistent diagnostic stress test; designing a systematic portfolio response to these scenarios—balancing tail resilience against opportunity cost, turnover, and regime uncertainty—is a more complex problem and lies intentionally outside the scope of this article.
+    </p>
+  </div>
+
+  <div class="wrap--wide">
+    <div class="table-container">
+      <table class="macro-table">
+        <thead>
+          <tr>
+            <th>Stress Scenario (Applied to Live Dec. 15, 2026 Allocations)</th>
+            <th class="num">Horizon / UUP</th>
+            <th class="num">M3 (Live)</th>
+            <th class="num">60/40 Bench</th>
+            <th class="num">S&amp;P 500 (SPY)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>S0 · Naive 2026 Statistical Beta</strong></td>
+            <td class="num">1M / -8%</td>
+            <td class="num neg">-1.83%</td>
+            <td class="num pos">+4.51%</td>
+            <td class="num pos">+5.80%</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>S1 · AI-Bust, EUR Unwind & Optional FX Hedging</strong></td>
+            <td class="num">1–3M / -8%</td>
+            <td class="num neg">-3.38%</td>
+            <td class="num neg">-10.20%</td>
+            <td class="num neg">-18.00%</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>S2 · Stagflation & >5–6% Correlation Flip</strong></td>
+            <td class="num">1–3M / -8%</td>
+            <td class="num neg">-3.41%</td>
+            <td class="num neg">-9.80%</td>
+            <td class="num neg">-14.00%</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>S3 · Extreme Systemic Quant USD Unwind</strong></td>
+            <td class="num">1M / -10%</td>
+            <td class="num neg">-4.99%</td>
+            <td class="num neg">-13.60%</td>
+            <td class="num neg">-22.00%</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>C1 · Credit Dislocation & Offshore USD Squeeze</strong></td>
+            <td class="num">1–3M / +5%</td>
+            <td class="num pos">+1.41%</td>
+            <td class="num neg">-7.80%</td>
+            <td class="num neg">-16.00%</td>
+          </tr>
+          <tr>
+            <td><strong>P1 · Benign Hormuz De-Escalation (Disinflation)</strong></td>
+            <td class="num">1–3M / -2%</td>
+            <td class="num neg">-0.16%</td>
+            <td class="num pos">+4.60%</td>
+            <td class="num pos">+6.00%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-container" style="margin-top:1.1rem;">
+      <table class="macro-table">
+        <thead>
+          <tr>
+            <th>Constant-Shock Decomposition (Prescribed UUP = &minus;8.00%)</th>
+            <th class="num">S0 Historical Beta (1M)</th>
+            <th class="num">S1 AI Credit Shock (1&ndash;3M)</th>
+            <th class="num">S2 Stagflation (1&ndash;3M)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>M3 Direct UUP Contribution (35.0% wt &times; &minus;8%)</strong></td>
+            <td class="num neg">&minus;2.80%</td>
+            <td class="num neg">&minus;2.80%</td>
+            <td class="num neg">&minus;2.80%</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>M3 All Other Sleeves (Joint-Behavior Flip)</strong></td>
+            <td class="num pos">+0.97%</td>
+            <td class="num neg">&minus;0.58%</td>
+            <td class="num neg">&minus;0.61%</td>
+          </tr>
+          <tr>
+            <td><strong>Total Simulated M3 Portfolio Outcome</strong></td>
+            <td class="num neg">&minus;1.83%</td>
+            <td class="num neg">&minus;3.38%</td>
+            <td class="num neg">&minus;3.41%</td>
+          </tr>
+          <tr>
+            <td><strong>Traditional 60/40 Benchmark (0% Direct UUP Weight)</strong></td>
+            <td class="num pos">+4.51%</td>
+            <td class="num neg">&minus;10.20%</td>
+            <td class="num neg">&minus;9.80%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure class="macro-figure">
+      <div style="background:#FFFFFF;border:0.5px solid #C3B9AC;overflow:hidden;font-family:'Lora',Georgia,serif;color:#14120F;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 18px;background:#F7F4F0;border-bottom:0.5px solid #C3B9AC;">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span style="font-family:'Space Mono',monospace;background:rgba(140,59,50,0.10);color:#8C3B32;border:0.5px solid #8C3B32;padding:2px 8px;font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">Stress Test Results</span>
+            <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#14120F;">Portfolio Stress P&amp;L &amp; Live M3 Sleeve Attribution</span>
+          </div>
+          <span style="font-family:'Space Mono',monospace;font-size:10px;color:#8A7F74;">Live Dec 15 Weights &middot; S0 Naive vs. S1&ndash;S3, C1 &amp; P1</span>
+        </div>
+        <svg viewBox="0 0 920 382" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#FFFFFF;font-family:'Space Mono',monospace;">
+  <style>
+    .d4-axis { font-size: 8.2px; fill: #8A7F74; }
+    .d4-hdr  { font-family: 'Playfair Display', serif; font-size: 12.2px; font-weight: 600; fill: #14120F; }
+    .d4-grid { stroke: rgba(195,185,172,0.42); stroke-width: 0.6; stroke-dasharray: 3,3; }
+    .d4-zero { stroke: #14120F; stroke-width: 1.0; }
+  </style>
+
+  <!-- Panel A Header & Legend -->
+  <text x="20" y="26" class="d4-hdr">Panel A &middot; Portfolio Stress P&amp;L Across Naive vs. Ontology Scenarios</text>
+  <g transform="translate(22,39)">
+    <rect x="0" y="0" width="9" height="9" rx="1" fill="#2C445E"/><text x="13" y="8" fill="#14120F" font-size="7.6">M3 Live</text>
+    <rect x="98" y="0" width="9" height="9" rx="1" fill="#9C9286"/><text x="111" y="8" fill="#5A544E" font-size="7.6">60/40 Bench</text>
+    <rect x="212" y="0" width="9" height="9" rx="1" fill="#8C3B32"/><text x="225" y="8" fill="#8C3B32" font-size="7.6">S&amp;P 500 (SPY)</text>
+  </g>
+  <line x1="48" y1="332.0" x2="508" y2="332.0" class="d4-grid"/>
+  <text x="42" y="335.2" text-anchor="end" class="d4-axis">-25%</text>
+  <line x1="48" y1="294.6" x2="508" y2="294.6" class="d4-grid"/>
+  <text x="42" y="297.8" text-anchor="end" class="d4-axis">-20%</text>
+  <line x1="48" y1="257.3" x2="508" y2="257.3" class="d4-grid"/>
+  <text x="42" y="260.5" text-anchor="end" class="d4-axis">-15%</text>
+  <line x1="48" y1="219.9" x2="508" y2="219.9" class="d4-grid"/>
+  <text x="42" y="223.1" text-anchor="end" class="d4-axis">-10%</text>
+  <line x1="48" y1="182.6" x2="508" y2="182.6" class="d4-grid"/>
+  <text x="42" y="185.8" text-anchor="end" class="d4-axis">-5%</text>
+  <line x1="48" y1="145.2" x2="508" y2="145.2" class="d4-zero"/>
+  <text x="42" y="148.4" text-anchor="end" class="d4-axis">0%</text>
+  <line x1="48" y1="107.9" x2="508" y2="107.9" class="d4-grid"/>
+  <text x="42" y="111.1" text-anchor="end" class="d4-axis">+5%</text>
+  <rect x="59.1" y="145.2" width="16.5" height="13.7" rx="1" fill="#2C445E"/>
+  <text x="67.3" y="168.4" text-anchor="middle" fill="#2C445E" font-size="6.8" font-weight="700">-1.8%</text>
+  <rect x="78.1" y="111.6" width="16.5" height="33.7" rx="1" fill="#9C9286"/>
+  <rect x="97.1" y="101.9" width="16.5" height="43.3" rx="1" fill="#8C3B32"/>
+  <text x="105.3" y="98.4" text-anchor="middle" fill="#8C3B32" font-size="6.8" font-weight="700">+6%</text>
+  <text x="86.3" y="351" text-anchor="middle" fill="#14120F" font-size="7.8" font-weight="700">S0 Naive</text>
+  <text x="86.3" y="363" text-anchor="middle" fill="#8A7F74" font-size="7.0">(-8% UUP)</text>
+  <rect x="135.8" y="145.2" width="16.5" height="25.2" rx="1" fill="#2C445E"/>
+  <text x="144.0" y="180.0" text-anchor="middle" fill="#2C445E" font-size="6.8" font-weight="700">-3.4%</text>
+  <rect x="154.8" y="145.2" width="16.5" height="76.2" rx="1" fill="#9C9286"/>
+  <rect x="173.8" y="145.2" width="16.5" height="134.5" rx="1" fill="#8C3B32"/>
+  <text x="182.0" y="289.2" text-anchor="middle" fill="#8C3B32" font-size="6.8" font-weight="700">-18%</text>
+  <text x="163.0" y="351" text-anchor="middle" fill="#14120F" font-size="7.8" font-weight="700">S1 AI-Bust</text>
+  <text x="163.0" y="363" text-anchor="middle" fill="#8A7F74" font-size="7.0">(-8% UUP)</text>
+  <rect x="212.4" y="145.2" width="16.5" height="25.5" rx="1" fill="#2C445E"/>
+  <text x="220.7" y="180.2" text-anchor="middle" fill="#2C445E" font-size="6.8" font-weight="700">-3.4%</text>
+  <rect x="231.4" y="145.2" width="16.5" height="73.2" rx="1" fill="#9C9286"/>
+  <rect x="250.4" y="145.2" width="16.5" height="104.6" rx="1" fill="#8C3B32"/>
+  <text x="258.7" y="259.3" text-anchor="middle" fill="#8C3B32" font-size="6.8" font-weight="700">-14%</text>
+  <text x="239.7" y="351" text-anchor="middle" fill="#14120F" font-size="7.8" font-weight="700">S2 Stagflation</text>
+  <text x="239.7" y="363" text-anchor="middle" fill="#8A7F74" font-size="7.0">(-8% UUP)</text>
+  <rect x="289.1" y="145.2" width="16.5" height="37.2" rx="1" fill="#2C445E"/>
+  <text x="297.3" y="192.0" text-anchor="middle" fill="#2C445E" font-size="6.8" font-weight="700">-5.0%</text>
+  <rect x="308.1" y="145.2" width="16.5" height="101.6" rx="1" fill="#9C9286"/>
+  <rect x="327.1" y="145.2" width="16.5" height="164.4" rx="1" fill="#8C3B32"/>
+  <text x="335.3" y="319.1" text-anchor="middle" fill="#8C3B32" font-size="6.8" font-weight="700">-22%</text>
+  <text x="316.3" y="351" text-anchor="middle" fill="#14120F" font-size="7.8" font-weight="700">S3 Tail</text>
+  <text x="316.3" y="363" text-anchor="middle" fill="#8A7F74" font-size="7.0">(-10% UUP)</text>
+  <rect x="365.8" y="134.7" width="16.5" height="10.5" rx="1" fill="#2C445E"/>
+  <text x="374.0" y="131.2" text-anchor="middle" fill="#2C445E" font-size="6.8" font-weight="700">+1.4%</text>
+  <rect x="384.8" y="145.2" width="16.5" height="58.3" rx="1" fill="#9C9286"/>
+  <rect x="403.8" y="145.2" width="16.5" height="119.5" rx="1" fill="#8C3B32"/>
+  <text x="412.0" y="274.3" text-anchor="middle" fill="#8C3B32" font-size="6.8" font-weight="700">-16%</text>
+  <text x="393.0" y="351" text-anchor="middle" fill="#14120F" font-size="7.8" font-weight="700">C1 Credit</text>
+  <text x="393.0" y="363" text-anchor="middle" fill="#8A7F74" font-size="7.0">(+5% UUP)</text>
+  <rect x="442.4" y="145.2" width="16.5" height="1.2" rx="1" fill="#2C445E"/>
+  <text x="450.7" y="155.9" text-anchor="middle" fill="#2C445E" font-size="6.8" font-weight="700">-0.2%</text>
+  <rect x="461.4" y="110.9" width="16.5" height="34.4" rx="1" fill="#9C9286"/>
+  <rect x="480.4" y="100.4" width="16.5" height="44.8" rx="1" fill="#8C3B32"/>
+  <text x="488.7" y="96.9" text-anchor="middle" fill="#8C3B32" font-size="6.8" font-weight="700">+6%</text>
+  <text x="469.7" y="351" text-anchor="middle" fill="#14120F" font-size="7.8" font-weight="700">P1 Peace</text>
+  <text x="469.7" y="363" text-anchor="middle" fill="#8A7F74" font-size="7.0">(-2% UUP)</text>
+
+  <!-- Divider -->
+  <line x1="522" y1="20" x2="522" y2="365" stroke="#E5DFD5" stroke-width="1"/>
+
+  <!-- Panel B Header & Legend -->
+  <text x="540" y="26" class="d4-hdr">Panel B &middot; M3 Sleeve Attribution (%)</text>
+  <g transform="translate(542,39)">
+    <rect x="0" y="0" width="9" height="9" rx="1" fill="#9C9286"/><text x="13" y="8" fill="#5A544E" font-size="7.4">S0 Naive (-1.83%)</text>
+    <rect x="122" y="0" width="9" height="9" rx="1" fill="#2C445E"/><text x="135" y="8" fill="#2C445E" font-size="7.4">S1 AI-Bust (-3.38%)</text>
+    <rect x="252" y="0" width="9" height="9" rx="1" fill="#8C3B32"/><text x="265" y="8" fill="#8C3B32" font-size="7.4">S2 Stagfl. (-3.41%)</text>
+  </g>
+  <line x1="590.8" y1="78" x2="590.8" y2="338" class="d4-grid"/>
+  <text x="590.8" y="352" text-anchor="middle" class="d4-axis">-3.0%</text>
+  <line x1="669.5" y1="78" x2="669.5" y2="338" class="d4-grid"/>
+  <text x="669.5" y="352" text-anchor="middle" class="d4-axis">-2.0%</text>
+  <line x1="748.3" y1="78" x2="748.3" y2="338" class="d4-grid"/>
+  <text x="748.3" y="352" text-anchor="middle" class="d4-axis">-1.0%</text>
+  <line x1="827.1" y1="78" x2="827.1" y2="338" class="d4-zero"/>
+  <text x="827.1" y="352" text-anchor="middle" class="d4-axis">+0.0%</text>
+  <line x1="866.5" y1="78" x2="866.5" y2="338" class="d4-grid"/>
+  <text x="866.5" y="352" text-anchor="middle" class="d4-axis">+0.5%</text>
+  <text x="568" y="95.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">UUP</text>
+  <rect x="606.5" y="82.5" width="220.6" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="606.5" y="89.3" width="220.6" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="606.5" y="96.1" width="220.6" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="123.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">IEF</text>
+  <rect x="827.1" y="110.5" width="28.1" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="827.1" y="117.3" width="16.4" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="788.9" y="124.1" width="38.2" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="151.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">TLT</text>
+  <rect x="827.1" y="138.5" width="14.4" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="816.6" y="145.3" width="10.5" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="789.2" y="152.1" width="37.9" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="179.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">XLV</text>
+  <rect x="827.1" y="166.5" width="17.0" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="805.0" y="173.3" width="22.1" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="809.4" y="180.1" width="17.7" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="207.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">VLU</text>
+  <rect x="827.1" y="194.5" width="8.6" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="808.2" y="201.3" width="18.9" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="812.0" y="208.1" width="15.1" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="235.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">DBC</text>
+  <rect x="824.1" y="222.5" width="3.0" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="816.8" y="229.3" width="10.3" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="827.1" y="236.1" width="28.7" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="263.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">XLE</text>
+  <rect x="824.2" y="250.5" width="2.9" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="818.2" y="257.3" width="8.9" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="827.1" y="264.1" width="14.8" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="291.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">GLD</text>
+  <rect x="827.1" y="278.5" width="9.9" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="827.1" y="285.3" width="7.2" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="827.1" y="292.1" width="9.2" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="568" y="319.5" text-anchor="end" fill="#14120F" font-size="8.6" font-weight="700">SHV</text>
+  <rect x="827.1" y="306.5" width="1.0" height="6.0" rx="1" fill="#9C9286"/>
+  <rect x="827.1" y="313.3" width="2.6" height="6.0" rx="1" fill="#2C445E"/>
+  <rect x="827.1" y="320.1" width="10.3" height="6.0" rx="1" fill="#8C3B32"/>
+  <text x="736" y="368" text-anchor="middle" class="d4-axis">Portfolio P&amp;L Contribution (%)</text>
+</svg>
+      </div>
+      <figcaption class="macro-caption">
+        <span class="fig-tag">Display 4 &mdash;</span> Panel A compares stress-horizon P&amp;L across all six regimes (<span class="tk">S0&ndash;S3</span>, <span class="tk">C1</span> Credit Squeeze, <span class="tk">P1</span> Hormuz De-Escalation) for live M3, 60/40, and <span class="tk">SPY</span>. Panel B decomposes M3 P&amp;L by sleeve across <span class="tk">S0&ndash;S2</span>, exposing how <span class="tk">IEF</span>, <span class="tk">TLT</span>, <span class="tk">XLV</span>, and <span class="tk">VLU</span> flip from statistical cushions (<span class="tk">S0</span>) to co-moving drags (<span class="tk">S1</span>/<span class="tk">S2</span>).
+      </figcaption>
+    </figure>
+
+    <div class="table-container">
+      <table class="macro-table">
+        <thead>
+          <tr>
+            <th>ETF Sleeve &amp; Scenario Vectors (% Return)</th>
+            <th class="num">M3 Wt</th>
+            <th class="num">M3 %RC</th>
+            <th class="num">S0 Naive</th>
+            <th class="num">S1 AI-Bust</th>
+            <th class="num">S2 Stagfl.</th>
+            <th class="num">S3 Tail</th>
+            <th class="num">C1 Credit</th>
+            <th class="num">P1 Peace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight-row">
+            <td><strong><span class="tk">UUP</span></strong> &middot; US Dollar Index</td>
+            <td class="num">35.00%</td>
+            <td class="num">47.31%</td>
+            <td class="num neg">-8.00%</td>
+            <td class="num neg">-8.0%</td>
+            <td class="num neg">-8.0%</td>
+            <td class="num neg">-10.0%</td>
+            <td class="num pos">+5.0%</td>
+            <td class="num neg">-2.0%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">SHV</span></strong> &middot; 0–1Y US T-Bills</td>
+            <td class="num">32.74%</td>
+            <td class="num">0.27%</td>
+            <td class="num pos">+0.04%</td>
+            <td class="num pos">+0.1%</td>
+            <td class="num pos">+0.4%</td>
+            <td class="num pos">+0.1%</td>
+            <td class="num pos">+0.3%</td>
+            <td class="num pos">+0.3%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">IEF</span></strong> &middot; 7–10Y US Treasuries</td>
+            <td class="num">13.85%</td>
+            <td class="num">11.90%</td>
+            <td class="num pos">+2.57%</td>
+            <td class="num pos">+1.5%</td>
+            <td class="num neg">-3.5%</td>
+            <td class="num neg">-1.0%</td>
+            <td class="num pos">+4.5%</td>
+            <td class="num pos">+2.5%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">XLV</span></strong> &middot; US Healthcare</td>
+            <td class="num">5.62%</td>
+            <td class="num">20.84%</td>
+            <td class="num pos">+3.85%</td>
+            <td class="num neg">-5.0%</td>
+            <td class="num neg">-4.0%</td>
+            <td class="num neg">-8.0%</td>
+            <td class="num neg">-6.0%</td>
+            <td class="num pos">+2.5%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">TLT</span></strong> &middot; 20+Y US Treasuries</td>
+            <td class="num">5.35%</td>
+            <td class="num">10.53%</td>
+            <td class="num pos">+3.41%</td>
+            <td class="num neg">-2.5%</td>
+            <td class="num neg">-9.0%</td>
+            <td class="num neg">-6.0%</td>
+            <td class="num pos">+3.0%</td>
+            <td class="num pos">+5.5%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">DBC</span></strong> &middot; Broad Commodities</td>
+            <td class="num">2.61%</td>
+            <td class="num">1.01%</td>
+            <td class="num neg">-1.47%</td>
+            <td class="num neg">-5.0%</td>
+            <td class="num pos">+14.0%</td>
+            <td class="num neg">-6.0%</td>
+            <td class="num neg">-10.0%</td>
+            <td class="num neg">-11.0%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">VLU</span></strong> &middot; US Value Equities</td>
+            <td class="num">2.40%</td>
+            <td class="num">4.53%</td>
+            <td class="num pos">+4.53%</td>
+            <td class="num neg">-10.0%</td>
+            <td class="num neg">-8.0%</td>
+            <td class="num neg">-14.0%</td>
+            <td class="num neg">-18.0%</td>
+            <td class="num pos">+4.5%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">XLE</span></strong> &middot; US Energy</td>
+            <td class="num">1.25%</td>
+            <td class="num">3.05%</td>
+            <td class="num neg">-2.99%</td>
+            <td class="num neg">-9.0%</td>
+            <td class="num pos">+15.0%</td>
+            <td class="num neg">-12.0%</td>
+            <td class="num neg">-13.0%</td>
+            <td class="num neg">-12.0%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">GLD</span></strong> &middot; Gold Bullion</td>
+            <td class="num">0.65%</td>
+            <td class="num">0.31%</td>
+            <td class="num pos">+19.28%</td>
+            <td class="num pos">+14.0%</td>
+            <td class="num pos">+18.0%</td>
+            <td class="num pos">+10.0%</td>
+            <td class="num pos">+3.0%</td>
+            <td class="num neg">-5.0%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">MCHI</span></strong> &middot; China Equities</td>
+            <td class="num">0.54%</td>
+            <td class="num">0.27%</td>
+            <td class="num pos">+8.18%</td>
+            <td class="num neg">-2.0%</td>
+            <td class="num neg">-5.0%</td>
+            <td class="num neg">-6.0%</td>
+            <td class="num neg">-10.0%</td>
+            <td class="num pos">+4.5%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">SPY</span></strong> &middot; S&P 500</td>
+            <td class="num">0.00%</td>
+            <td class="num">0.00%</td>
+            <td class="num pos">+5.80%</td>
+            <td class="num neg">-18.0%</td>
+            <td class="num neg">-14.0%</td>
+            <td class="num neg">-22.0%</td>
+            <td class="num neg">-16.0%</td>
+            <td class="num pos">+6.0%</td>
+          </tr>
+          <tr>
+            <td><strong><span class="tk">EEM</span></strong> &middot; Emerging Markets</td>
+            <td class="num">0.00%</td>
+            <td class="num">0.00%</td>
+            <td class="num pos">+12.26%</td>
+            <td class="num neg">-6.0%</td>
+            <td class="num neg">-4.0%</td>
+            <td class="num neg">-10.0%</td>
+            <td class="num neg">-14.0%</td>
+            <td class="num pos">+5.5%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h3 class="subhead">Sequence 4 (C1): Further credit dislocation and the left tail of the Dollar Smile</h3>
+    <p>
+      Not every credit shock weakens the US Dollar. Drawing on our ontology, we construct a five-stage contagion scenario in which signs of credit deterioration in AI infrastructure escalate into a classical <strong>offshore USD funding crunch</strong> rather than US capital flight: (1) neocloud project-debt freezes and bank pushback on pre-IPO AI credit facilities tighten private credit; (2) higher-for-longer short rates collide with the corporate refinancing wall, squeezing interest coverage and exposing liquidity mismatches in private-credit funds lent to AI-disrupted software borrowers; (3) stressed non-banks draw down committed bank credit lines<sup class="ref-cite"><a href="#ref-7">[7]</a></sup> just as prime brokers and repo desks hike collateral haircuts and issue margin calls; (4) downgrades inside lease-backed data-center securitizations force illiquid life insurers and pensions to liquidate public corporate bonds and long Treasuries for cash; and (5) global counterparties scramble for Dollar collateral, blowing out offshore cross-currency basis and driving <span class="tk">UUP</span> and intermediate Treasuries higher while equities and cyclical commodities sell off (Table 3).
+    </p>
+    <p>
+      Under this credit-dislocation sequence (<span class="tk">C1</span>), live M3 flips into positive territory while 60/40 and US equities post heavy losses (Table 2). Crucially, comparing <span class="tk">S1</span> against <span class="tk">C1</span> shows why mechanism identification sits at the center of portfolio governance: <strong>the direct contribution of <span class="tk">UUP</span> accounts for approximately 95% of the net simulated performance difference between <span class="tk">S1</span> and <span class="tk">C1</span>, with the remaining asset contributions largely offsetting one another</strong>. In real time, one observable fork separates them: widening offshore cross-currency basis signals a global Dollar funding squeeze (<span class="tk">C1</span>), whereas rapid EUR appreciation—potentially escalating into surging European FX forward USD selling—paired with deteriorating US Treasury convenience yields signals a US confidence shock (<span class="tk">S1</span>).
+    </p>
+
+    <h3 class="subhead">Sequence 5 (P1): The constructive case—benign Hormuz de-escalation</h3>
+    <p>
+      Finally, institutional stress testing must evaluate the upside. While a grand Middle East settlement remains unlikely in 2027, our ontology identifies a concrete diplomatic pathway toward a <strong>narrow maritime navigation accord (<span class="tk">P1</span>)</strong>: the December 18 Berlin summit uniting Regional Four and European Four foreign ministers<sup class="ref-cite"><a href="#ref-14">[14]</a></sup>, paired with a more pragmatic Israeli coalition and mutual exhaustion in Washington and Tehran. Reopening safe tanker transit and demining Hormuz would pull crude back toward its fundamental surplus floor, unlock seaborne sulfur so China can ease its sulfuric-acid export halt, and pull inflation safely below the correlation-flip region—driving a disinflationary rally in Treasuries and equities alongside mild Dollar softening (Table 3).
+    </p>
+    <p>
+      For our live M3 portfolio, this simulation addresses a common allocator concern about holding a large Dollar and short-term Treasury allocation: over the initial de-escalation adjustment—before weekly walk-forward rebalancing rotates capital back into risk-on trends—live M3 finishes virtually flat (Table 2). Because M3 already trimmed commodities, energy, and gold in November while expanding its Treasury sleeve, duration gains plus defensive equities and cash almost entirely offset the Dollar and energy drag.
+    </p>
+
+    <div class="group-sum">
+      <div class="group-box">
+        <h4>Holding the Shock Constant</h4>
+        <p>Across <span class="tk">S0</span>, <span class="tk">S1</span>, and <span class="tk">S2</span>, the direct Dollar contribution to M3 is identical—yet the remaining portfolio flips from a historical diversification offset into a net drag, while a 60/40 benchmark with no direct Dollar position swings by nearly fifteen percentage points (Table 2).</p>
+      </div>
+      <div class="group-box">
+        <h4>Monitoring Emerging Transmission Mechanisms</h4>
+        <p>Because rolling estimates of volatility and correlation can be slow to reflect emerging structural changes, financial institutions can complement quantitative risk monitoring with observable indicators identified through ontology-driven analysis: <b>(1)</b> hyperscaler CDS &amp; offshore cross-currency basis (<span class="tk">C1</span> vs. <span class="tk">S1</span> fork); <b>(2)</b> US Treasury convenience yields &amp; long-dated swap spreads; <b>(3)</b> IMF COFER reserve shares, CIPS clearing flows, &amp; stablecoin outflows converted out of USD; and <b>(4)</b> Hormuz shipping disruption &amp; the January 2027 US&ndash;China trade truce expiry.</p>
+      </div>
+    </div>
+
+    <h3 class="subhead">Beyond asset management: ontology-driven stress testing across financial institutions</h3>
+    <p>
+      Although illustrated here through a multi-asset portfolio, the methodology extends naturally to banking, insurance, and other financial institutions. The same AI credit dislocation (<span class="tk">C1</span>) that reprices portfolio securities may propagate through committed bank credit facilities, collateral haircuts, counterparty exposures, wholesale funding markets, and liquidity buffers. Formal ontologies provide a common representation of these interdependencies across business lines and risk categories. Once identified, the resulting transmission mechanisms inform the construction of institution-specific scenarios, which existing credit, market, liquidity, and capital models can then evaluate—retaining established risk infrastructure while enriching it with emerging economic relationships that remain difficult to estimate from historical observations alone.
+    </p>
+
+    <div class="table-container" style="margin:1.2rem 0 1.8rem;">
+      <table class="macro-table">
+        <thead>
+          <tr>
+            <th>Financial Application</th>
+            <th>Ontology Contribution (Scenario Layer)</th>
+            <th>Existing Institutional Engine (Loss Layer)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Asset Management &amp; SWFs</strong></td>
+            <td>Emerging cross-asset dependencies &amp; correlation-breakdown pathways</td>
+            <td>Portfolio valuation &amp; multi-asset drawdown models</td>
+          </tr>
+          <tr>
+            <td><strong>Commercial Banking</strong></td>
+            <td>Macro-to-borrower &amp; committed-facility contagion mechanisms</td>
+            <td>Credit migration, default &amp; capital-depletion models</td>
+          </tr>
+          <tr>
+            <td><strong>Investment Banking</strong></td>
+            <td>Collateral deterioration, funding-squeeze &amp; forced-sale linkages</td>
+            <td>Trading-book revaluation, counterparty &amp; liquidity shortfall models</td>
+          </tr>
+          <tr>
+            <td><strong>Insurance &amp; Pensions</strong></td>
+            <td>Joint asset-side credit illiquidity &amp; liability-rate transmission</td>
+            <td>Solvency ratio, economic surplus &amp; asset-liability models</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subhead">Beyond historical dependence</h3>
+    <p>
+      The results in this study illustrate a fundamental challenge in financial stress testing: specifying the size of an initiating shock is only part of the exercise. Equally consequential is identifying the economic, institutional, and contractual relationships through which that shock propagates. Formal ontology learning offers a systematic, traceable, and reusable approach to representing and exploring those relationships across domains before sufficient historical observations accumulate for reliable statistical calibration.
+    </p>
+    <p>
+      <strong>Historical observations inform our understanding of how financial systems have behaved. Formal ontologies help us explore how their evolving structure may cause them to behave differently.</strong>
+    </p>
+
+    <div class="references-block" id="references">
+      <h3 class="subhead">References &amp; Primary Sources</h3>
+      <ol class="ref-list">
+        <li id="ref-1">
+          <strong>Tasche, Dirk (2008) &amp; Maillard, Sébastien, Roncalli, Thierry, and Teïletche, Jérôme (2010).</strong> <em>&ldquo;The Properties of Equally Weighted Risk Contributing Portfolios.&rdquo;</em> <span>The Journal of Portfolio Management</span>, Vol. 36, No. 4, pp. 60&ndash;70.
+          <span class="ref-meta">Analytical framework for Euler marginal, component, and percentage risk contribution (%RC) across multi-asset portfolios.</span>
+        </li>
+        <li id="ref-2">
+          <strong>Morgan Stanley Research &amp; S&amp;P Global Market Intelligence (2026, institutional client briefings).</strong> Circular AI financing, vendor backstops, and hyperscaler credit-equity reflexivity.
+          <span class="ref-meta">Mapping of 14 circular AI financing structures ($300B equity + $650B debt linked to $1.4T revenue commitments) and sponsor concentration risk.</span>
+        </li>
+        <li id="ref-3">
+          <strong>Reuters (December 2026).</strong> <em>&ldquo;Exclusive: OpenAI faces resistance from banks in bid for additional credit, sources say.&rdquo;</em>
+          <span class="ref-meta">Reporting on money-center bank pushback against OpenAI&rsquo;s $5.2B revolver expansion alongside elevated Oracle (373 bps) and SoftBank (605 bps) 5-year CDS levels.</span>
+        </li>
+        <li id="ref-4">
+          <strong>SemiAnalysis / Infrastructure Compute Research (December 9, 2026, client briefing).</strong> <em>&ldquo;Anthropic and Nscale: Brutal Lessons on Compute Financing from the Monarch Pause.&rdquo;</em>
+          <span class="ref-meta">Suspension of Nscale&rsquo;s West Virginia Monarch Compute Campus five days post-permit and 40.6% downward revision to 2027&ndash;2030 neocloud capex forecasts.</span>
+        </li>
+        <li id="ref-5">
+          <strong>Le Grand Continent (December 2026) &amp; European Central Bank (August 2026).</strong> <em>&ldquo;L&rsquo;&eacute;pargne des Europ&eacute;ens finance de plus en plus l&rsquo;IA am&eacute;ricaine&rdquo;</em> (institutional press analysis) &amp; ECB Blog (<a href="https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260831~dac6a37e73.en.html" target="_blank" rel="noopener">ecb.europa.eu</a>), citing Bruegel &amp; Capital Economics.
+          <span class="ref-meta">Analysis of $60B euro-denominated hyperscaler bond issuance and estimated Eurozone balance-sheet exposure (&euro;1.4T investor / &euro;333B household shock) to a 30% US AI equity drawdown.</span>
+        </li>
+        <li id="ref-6">
+          <strong>Bank for International Settlements (September 2025) &amp; BIS Bulletin No. 105 (2025).</strong> <em>&ldquo;Triennial Central Bank Survey: OTC foreign exchange turnover in April 2025&rdquo;</em> (<a href="https://www.bis.org/statistics/rpfx25.htm" target="_blank" rel="noopener">bis.org/statistics/rpfx25.htm</a>) &amp; <em>&ldquo;The US dollar&rsquo;s slide in April 2025: the role of FX hedging&rdquo;</em> (<a href="https://www.bis.org/publ/bisbull105.htm" target="_blank" rel="noopener">bis.org/publ/bisbull105.htm</a>).
+          <span class="ref-meta">Triennial survey (pp. 5, 6, 9, 11&ndash;13): USD on one side of 89.2% of $9.6T/day OTC FX turnover; gross global outright FX forward turnover up +60% vs. April 2022 to $1.85T/day ($1.65T/day USD-involved; +72% with other financial institutions). BIS Bulletin 105 specifically documents non-US investors&rsquo; ex-post FX hedging during April&ndash;May 2025.</span>
+        </li>
+        <li id="ref-7">
+          <strong>International Monetary Fund (October 2026).</strong> <em>&ldquo;World Economic Outlook: Resilience Under Strain, Urgent Choices&rdquo;</em> (Scenario C: <em>Market Correction</em>) &amp; <em>&ldquo;Global Financial Stability Report&rdquo;</em> (<a href="https://www.imf.org/en/Publications/WEO" target="_blank" rel="noopener">imf.org/en/Publications/WEO</a>).
+          <span class="ref-meta">Macroeconomic calibration linking an abrupt US AI market correction to an approximate 6% effective US Dollar depreciation, plus GFSR analysis of bank-to-NBFI credit lines (+18% YoY).</span>
+        </li>
+        <li id="ref-8">
+          <strong>Ahmed, Rashad &amp; Aldasoro, I&ntilde;aki — Bank for International Settlements (December 2026).</strong> <em>&ldquo;BIS Bulletin No. 141: Foreign demand for stablecoins and the US dollar.&rdquo;</em> <a href="https://www.bis.org/publ/bisbull141.htm" target="_blank" rel="noopener">bis.org/publ/bisbull141.htm</a>
+          <span class="ref-meta">Pages 1&ndash;4: ~$300B global USD stablecoin market with an estimated two-thirds to three-quarters (~$200&ndash;225B) held outside the US; a $3.5B 5-day inflow temporarily lowers 3M T-bill yields ~4 bps and lifts broad USD ~0.3% (&gt;0.6% vs. EUR), with FX effects less precisely estimated than yield effects.</span>
+        </li>
+        <li id="ref-9">
+          <strong>Lewrick, Ulf, Schmieder, Christian &amp; Stastny, Tomas — Bank for International Settlements (December 2026) &amp; OECD (2026).</strong> <em>&ldquo;BIS Bulletin No. 143: Who is funding the AI build-out and who bears the risk?&rdquo;</em> (<a href="https://www.bis.org/publ/bisbull143.htm" target="_blank" rel="noopener">bis.org/publ/bisbull143.htm</a>) &amp; OECD Global Debt / Institutional Illiquidity Reports.
+          <span class="ref-meta">Page 4: $62B US data-center ABS and CMBS market ($51B identified tranches, of which US life insurers hold $15B or ~30%); standalone capital charge on a senior A-rated data-center ABS is ~$0.80/$100 in the US vs. $75 under Solvency II.</span>
+        </li>
+        <li id="ref-10">
+          <strong>International Energy Agency (2026).</strong> <em>&ldquo;Global Critical Minerals Outlook 2026&rdquo;</em> &amp; <em>&ldquo;The Middle East and Global Energy Markets&rdquo;</em> (<a href="https://www.iea.org/topics/the-middle-east-and-global-energy-markets" target="_blank" rel="noopener">iea.org</a>).
+          <span class="ref-meta">Documents ~50% of global seaborne sulfur transit via Hormuz alongside China&rsquo;s May 2026 halt on sulfuric acid exports (~34% of global exports), tightening acid-leach refining costs for critical minerals and fertilizers.</span>
+        </li>
+        <li id="ref-11">
+          <strong>Future Fund (November 2025, institutional position paper).</strong> <em>&ldquo;Position Paper — Portfolio Resilience: Part One.&rdquo;</em>
+          <span class="ref-meta">Empirical analysis of the equity-bond correlation inflection when inflation persists in the 5&ndash;6% region and its consequences for nominal 60/40 diversification.</span>
+        </li>
+        <li id="ref-12">
+          <strong>Chollet, Derek — JPMorganChase Center for Geopolitics (December 17, 2026, private client briefing).</strong> <em>&ldquo;Window on the World: 2027 Geopolitical Outlook.&rdquo;</em>
+          <span class="ref-meta">Post-IEEPA US tariff reconstruction (~14% effective rate), Jan 10, 2027 US&ndash;China trade truce expiry, non-US trade rewiring (CPTPP talks with UAE/Indonesia/Philippines), Fortress Iran stalemate, and US fiscal-military constraints.</span>
+        </li>
+        <li id="ref-13">
+          <strong>NBER Working Papers, IMF COFER Data &amp; SWIFT / CIPS Statistics (2026, institutional data synthesis).</strong> US Treasury convenience yields, swap-spread compression, and global reserve/clearing indicators.
+          <span class="ref-meta">5Y Treasury convenience yield averaging &minus;26 bps post-2021 (&minus;30 bps monitoring threshold), IMF COFER USD reserve share at 56.77% (55% threshold), SWIFT USD trade-finance share at 81%, and +44.7% monthly CIPS volume growth.</span>
+        </li>
+        <li id="ref-14">
+          <strong>Reuters (December 17, 2026), Bank of England (December 17, 2026), ING Economics (James Smith, December 17, 2026, client briefing) &amp; The National (December 18, 2026).</strong> <em>&ldquo;Iran says two tankers hit mines during oil transfers&rdquo;</em> (<a href="https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/" target="_blank" rel="noopener">reuters.com</a>) &amp; <em>&ldquo;Monetary Policy Summary and Minutes — December 2026&rdquo;</em> (<a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026" target="_blank" rel="noopener">bankofengland.co.uk</a>).
+          <span class="ref-meta">Dec 17 IRGC-reported tanker mine strikes east of Hormuz (Brent $89.49/bbl, +5% weekly), Berlin R4+E4 diplomacy, and the BoE&rsquo;s 5&ndash;4 hold at 4.00% after lowering its mid-2027 UK CPI peak forecast toward ~4%.</span>
+        </li>
+      </ol>
+    </div>
+
+    <div class="note-box">
+      <strong>Methodological Note</strong>
+      While the underlying equilibrium portfolio is computed on a weekly walk-forward cadence by a specialized quantitative meta-agent (non-GenAI) triggered by the Merlin Intelligence team, this Global Macro Research edition demonstrates our ontology-driven stress-testing methodology: using the <strong>Merlin Intelligence Global Macro ontology</strong> (powered by our open-source <em>olaf</em> stack) to derive consistent cross-asset stress scenarios for emergent structural interdependencies where classical statistical models lack historical calibration data.
+    </div>
+
+    <div class="note-box disclaimer">
+      <strong>Regulatory &amp; Compliance Disclosure</strong>
+      This research paper is prepared for institutional, professional, and educational audiences only. It does not constitute investment advice, financial analysis, an endorsement, or an offer or solicitation to buy or sell any financial instrument. Stress-test scenarios (<span class="tk">S0&ndash;S3</span>, <span class="tk">C1</span>, <span class="tk">P1</span>) are illustrative structural simulations applied to live December 15, 2026 target allocations and do not represent guaranteed downside bounds or forecasts of future performance. Capital is subject to risk of loss.
+    </div>
+
+    <div class="note-box" style="margin-top: 1.4rem;">
+      <strong>Earlier in Series &amp; Thematic Signal Briefings</strong>
+      Series archive: <a href="macro-research-2026-10-06.html" style="color: var(--gold);">Part 1 (Oct 6): When a Portfolio Becomes a Market Barometer</a> &nbsp;&middot;&nbsp; <a href="macro-research-2026-10-14.html" style="color: var(--gold);">Macro Monitor (Oct 14): Tightening Bounds, Compressing Risk</a> &nbsp;&middot;&nbsp; <a href="macro-research-2026-11-06.html" style="color: var(--gold);">Part 2 (Nov 6): Patience Is Priced, Scarcity Is Scarce, and Beta Is Rationed</a> &nbsp;&middot;&nbsp; <a href="macro-research-2026-11-30.html" style="color: var(--gold);">Part 3 (Nov 30): When the Spark Hit the Leverage, Credit Spoke Louder Than Equities</a>.<br>
+      Connected structural briefings: <a href="merlin_signal_04_grey_rhino.html" style="color: var(--gold);">Signal No. 4: The AI Grey Rhino</a> &nbsp;&middot;&nbsp; <a href="merlin_signal_03_asymmetric_shock.html" style="color: var(--gold);">Signal No. 3: The Asymmetric Shock</a> &nbsp;&middot;&nbsp; <a href="../pages/open-source.html" style="color: var(--gold);"><em>olaf</em> &amp; <em>eigenmind</em> Open Source</a>.
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="wrap--wide">
+    <div class="footer-inner">
+      <span class="footer-copy">&copy; 2026 Merlin Intelligence</span>
+      <span class="footer-copy">
+        <a href="../pages/manifesto.html">manifesto</a>
+        &nbsp;|&nbsp;
+        <a href="../pages/team.html">founding team</a>
+        &nbsp;|&nbsp;
+        <a href="../pages/signals.html">signal series</a>
+        &nbsp;|&nbsp;
+        <a href="../pages/macro-research.html">global macro research</a>
+        &nbsp;|&nbsp;
+        <a href="../pages/open-source.html">open source</a>
+        &nbsp;|&nbsp;
+        <a href="https://github.com/merlin-intelligence" target="_blank" rel="noopener">github / merlin-intelligence</a>
+        &nbsp;|&nbsp;
+        <a href="../pages/legal-notice.html">legal notice</a>
+      </span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

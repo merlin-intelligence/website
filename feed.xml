@@ -5,7 +5,7 @@
   <link href="https://www.merlin-intelligence.eu/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://www.merlin-intelligence.eu/" rel="alternate" type="text/html"/>
   <id>https://www.merlin-intelligence.eu/</id>
-  <updated>2026-12-01T09:00:00Z</updated>
+  <updated>2026-12-18T09:00:00Z</updated>
   <author>
     <name>Marion Schaeffer</name>
     <uri>https://www.merlin-intelligence.eu/team/marion-schaeffer.html</uri>
@@ -14,6 +14,16 @@
     <name>François Oustry</name>
     <uri>https://www.merlin-intelligence.eu/team/francois-oustry.html</uri>
   </author>
+
+  <entry>
+    <title>Stress testing emerging risks before the data exists</title>
+    <link href="https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html" rel="alternate" type="text/html"/>
+    <id>https://www.merlin-intelligence.eu/articles/macro-research-2026-12-18.html</id>
+    <published>2026-12-18T09:00:00Z</published>
+    <updated>2026-12-18T09:00:00Z</updated>
+    <category term="Global Macro Research"/>
+    <summary>Equilibrium Portfolio Series, Part 4. How formal ontologies map cross-asset transmission mechanisms across portfolios and financial institutions—illustrated through a live US Dollar shock across five structural scenarios (AI credit deterioration, Hormuz sulfur stagflation, compound liquidity unwind, offshore USD funding squeeze, and Hormuz de-escalation).</summary>
+  </entry>
 
   <entry>
     <title>When the Spark Hit the Leverage, Credit Spoke Louder Than Equities</title>
